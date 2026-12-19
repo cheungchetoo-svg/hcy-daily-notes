@@ -1,0 +1,1679 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>So that (purpose) · HCY English · P.6 · Unit 4</title>
+<style>
+:root{
+  --ink:#1f2a44; --blue:#1f6fd6; --green:#1c8f4f; --yellow:#ffc928; --orange:#ff8a1f;
+  --red:#e8303f; --purple:#6a4cf0; --pink:#d6336c; --teal:#0b8a87;
+  --key:#d6001c;
+}
+*{box-sizing:border-box}
+[hidden]{display:none !important}
+html{scroll-behavior:smooth}
+body{
+  margin:0; color:var(--ink);
+  font-family:"Trebuchet MS","Segoe UI",system-ui,-apple-system,"Helvetica Neue",Arial,sans-serif;
+  font-size:clamp(19px, 0.95vw + 14px, 28px); line-height:1.5;
+  background:#fff8e1;
+  background-image:radial-gradient(#ffe7a3 2px, transparent 2px);
+  background-size:28px 28px;
+}
+.skip{position:absolute;left:-9999px;top:8px}
+.skip:focus{left:12px;z-index:100;background:#fff;padding:8px 14px;border-radius:12px}
+:focus-visible{outline:4px solid #1f2a44; outline-offset:3px}
+.kw{color:var(--key); font-weight:900}
+.zh{font-family:"Noto Sans CJK TC","Microsoft JhengHei","PingFang TC","Heiti TC",sans-serif; font-size:.78em; color:#5a6478; font-weight:700; white-space:nowrap}
+.sr{position:absolute; width:1px; height:1px; overflow:hidden; clip:rect(0 0 0 0); white-space:nowrap}
+
+/* ---------- Header & nav ---------- */
+header.hero{
+  background:linear-gradient(135deg,#ff8a1f 0%,#ff5fa2 50%,#7b5cff 100%);
+  color:#fff; text-align:center; padding:26px 16px 34px;
+}
+.hero h1{font-size:clamp(36px, 4.4vw + 16px, 78px); margin:0 0 6px; line-height:1.1; text-shadow:0 4px 0 rgba(0,0,0,.18)}
+.hero p{margin:0 auto; max-width:860px; font-size:1.1em; font-weight:700}
+.hero .big-emoji{font-size:2.3em; display:inline-block; animation:wobble 2.6s infinite ease-in-out}
+@keyframes wobble{0%,100%{transform:rotate(0)}15%{transform:rotate(-9deg)}30%{transform:rotate(9deg)}45%{transform:rotate(-5deg)}60%{transform:rotate(5deg)}75%{transform:rotate(0)}}
+.hero-pills{display:flex; gap:10px; justify-content:center; flex-wrap:wrap; margin-top:16px}
+.hero-pills a{color:#fff; text-decoration:none; font-weight:900; border-radius:999px; padding:6px 18px; border:3px solid rgba(255,255,255,.85); box-shadow:0 4px 0 rgba(0,0,0,.18)}
+.hero-pills a:hover{filter:brightness(1.1)}
+nav.toc{
+  position:sticky; top:0; z-index:20; background:rgba(255,255,255,.96);
+  box-shadow:0 3px 12px rgba(0,0,0,.1); padding:8px; display:flex; gap:6px; flex-wrap:wrap; justify-content:center;
+}
+nav.toc a{
+  text-decoration:none; color:var(--ink); background:#eef4ff; border:3px solid #cfe0ff;
+  border-radius:999px; padding:4px 11px; font-weight:800; font-size:.64em; white-space:nowrap;
+}
+nav.toc a:hover, nav.toc a:focus-visible{background:#ffe680; border-color:var(--yellow)}
+nav.toc a.star{background:#fff1b8; border-color:var(--yellow)}
+@media (max-width:1360px){ nav.toc a{font-size:.6em; padding:3px 9px} nav.toc{gap:5px} }
+@media (max-width:1100px){ nav.toc a{font-size:.62em; padding:3px 8px} }
+@media (max-width:760px){
+  nav.toc{flex-wrap:nowrap; overflow-x:auto; justify-content:flex-start; -webkit-overflow-scrolling:touch}
+}
+
+main{max-width:1160px; margin:0 auto; padding:12px 14px 30px}
+section{
+  background:#fff; border-radius:30px; padding:clamp(16px, 3vw, 38px); margin:26px 0;
+  border:5px solid var(--c, #cfe0ff); box-shadow:0 8px 0 var(--c, #cfe0ff), 0 14px 30px rgba(0,0,0,.08);
+  scroll-margin-top:90px;
+}
+section h2{margin:0 0 12px; font-size:clamp(30px, 2.6vw + 14px, 52px); line-height:1.15; color:var(--c2, var(--blue))}
+section h3{color:var(--c2, var(--ink))}
+.num{
+  display:inline-grid; place-items:center; width:1.35em; height:1.35em; border-radius:50%;
+  background:var(--c2, var(--blue)); color:#fff; font-size:.8em; margin-right:8px; vertical-align:.08em;
+}
+.lead{font-size:1.08em; margin-top:0}
+.two{display:grid; grid-template-columns:1fr 1fr; gap:26px; align-items:start}
+@media (max-width:860px){ .two{grid-template-columns:1fr} }
+.facts{list-style:none; padding:0; margin:0}
+.facts li{background:var(--tint, #f4f8ff); border-radius:18px; padding:10px 16px; margin:10px 0; border-left:10px solid var(--c2, var(--blue))}
+.btn{
+  font:inherit; font-weight:800; font-size:.92em; border:none; border-radius:999px; padding:10px 22px; min-height:56px;
+  cursor:pointer; color:#fff; background:var(--bg, var(--blue)); box-shadow:0 5px 0 rgba(0,0,0,.22);
+  transition:transform .08s, box-shadow .08s; touch-action:manipulation;
+}
+.btn:hover{filter:brightness(1.08)}
+.btn:active{transform:translateY(3px); box-shadow:0 2px 0 rgba(0,0,0,.22)}
+.btn:disabled{opacity:.45; cursor:default; filter:none}
+.btn-row{display:flex; gap:12px; flex-wrap:wrap; justify-content:center; margin:14px 0 4px}
+.note{
+  background:#f3eeff; border:3px dashed var(--purple); border-radius:20px; padding:12px 18px; margin-top:18px; font-size:.9em;
+}
+.note.warn{background:#fff0f0; border-color:var(--red)}
+.note.tip{background:#fffbe6; border-color:#e0a800}
+.hint{display:inline-block; background:var(--yellow); color:var(--ink); font-weight:900; border-radius:999px; padding:6px 18px; animation:bounce 1.4s infinite}
+@keyframes bounce{0%,100%{transform:translateY(0)}50%{transform:translateY(-6px)}}
+
+/* ---------- Formula & examples ---------- */
+.formula{
+  font-size:clamp(24px, 2.3vw + 13px, 46px); font-weight:900; text-align:center; line-height:1.6;
+  background:var(--tint, #f4f8ff); border:4px solid var(--c, #cfe0ff); border-radius:26px; padding:14px 16px; margin:14px 0 20px;
+}
+.formula .f-if{color:var(--key)}
+.formula .f-part{display:inline-block; color:var(--key); background:#fff; border:4px solid var(--key); border-radius:18px; padding:0 14px; line-height:1.35; margin:4px 0}
+.formula .f-comma{color:var(--key); font-size:1.3em; line-height:0; margin:0 4px 0 2px}
+.formula .f-g{white-space:nowrap}
+@media (max-width:600px){ .formula{font-size:21px} .formula .f-part{padding:0 8px; border-width:3px} }
+@media (max-width:400px){ .formula{font-size:18px} }
+.formula .f-sub{display:block; font-size:.5em; color:#5a6478; font-weight:800; line-height:1.4; margin-top:6px}
+.ex{display:flex; align-items:center; gap:12px; background:#fff; border:4px solid var(--c, #cfe0ff); border-radius:22px; padding:10px 12px 10px 18px; margin:12px 0; box-shadow:0 4px 0 var(--c, #cfe0ff)}
+.ex-t{margin:0; flex:1; font-size:1.06em; font-weight:700}
+.ex-t .ic{color:var(--c2)}
+.ex-e{font-size:1.5em; flex:none}
+.say{
+  flex:none; width:58px; height:58px; border-radius:50%; border:none; cursor:pointer; font-size:1.25em; line-height:1;
+  background:var(--c2, var(--blue)); color:#fff; box-shadow:0 4px 0 rgba(0,0,0,.22); touch-action:manipulation;
+}
+.say:active{transform:translateY(3px); box-shadow:0 1px 0 rgba(0,0,0,.22)}
+.say.speaking{animation:pulse .8s infinite}
+@keyframes pulse{50%{transform:scale(1.12)}}
+.no-speech .say{display:none}
+@media (max-width:600px){ .ex{padding:8px 8px 8px 14px; gap:8px} .ex-e{display:none} .say{width:50px; height:50px; font-size:1.1em} }
+.src{display:inline-block; background:#eef4ff; color:var(--blue); font-weight:900; font-size:.68em; border-radius:999px; padding:1px 10px; vertical-align:.2em; white-space:nowrap}
+.reveal-btn{font:inherit; font-weight:800; font-size:.8em; background:#fff; color:var(--c2); border:3px solid var(--c2); border-radius:999px; padding:4px 14px; min-height:46px; cursor:pointer; margin:0 0 6px 18px}
+.reveal-box{margin:0 0 12px 18px; background:#fffbe6; border-radius:16px; padding:8px 16px; font-weight:800; font-size:.92em; border-left:8px solid #e0a800}
+
+/* ---------- 0. What ---------- */
+#what{--c:#ffd3a8; --c2:#d9480f; --tint:#fff4e8}
+.clauses{display:flex; flex-wrap:wrap; gap:16px; justify-content:center; align-items:flex-end; margin:16px 0 6px}
+.clause{border-radius:24px; padding:10px 22px 14px; font-size:clamp(24px, 2.2vw + 12px, 44px); font-weight:900; text-align:center; box-shadow:0 6px 0 rgba(0,0,0,.12); transition:transform .35s}
+.clause .tag{display:block; font-size:.42em; font-weight:900; text-transform:uppercase; letter-spacing:.04em; margin-bottom:2px}
+.clause.ifc{background:#fff1e0; border:5px solid #ff8a1f}
+.clause.ifc .tag{color:#d9480f}
+.clause.mainc{background:#e7f5ff; border:5px solid #1f6fd6}
+.clause.mainc .tag{color:#1f6fd6}
+.comma-big{color:var(--key); font-size:1.5em; line-height:0; display:inline-block; animation:bounce 1.4s infinite}
+.comma-badge{display:inline-block; background:var(--key); color:#fff; border-radius:999px; padding:4px 16px; font-weight:900}
+.comma-badge.no{background:#5a6478}
+#swapMsg{text-align:center; font-weight:900; font-size:1.08em; min-height:1.6em; margin:12px 0 0}
+.types4{display:grid; grid-template-columns:repeat(4,1fr); gap:14px; margin-top:20px}
+@media (max-width:860px){ .types4{grid-template-columns:1fr 1fr} }
+@media (max-width:460px){ .types4{grid-template-columns:1fr} }
+.tcard{display:block; text-decoration:none; color:#fff; border-radius:24px; padding:14px; text-align:center; box-shadow:0 6px 0 rgba(0,0,0,.2); transition:transform .15s}
+.tcard:hover, .tcard:focus-visible{transform:translateY(-4px) rotate(-1deg)}
+.tcard .e{font-size:2.2em; line-height:1.1; display:block}
+.tcard b{font-size:1.15em; display:block}
+.tcard span.u{font-size:.85em; font-weight:700}
+.t-zero{background:#0b8a87} .t-first{background:#1f6fd6} .t-second{background:#6a4cf0} .t-third{background:#d6336c}
+
+/* ---------- 1–4 types ---------- */
+#zero{--c:#a8ece9; --c2:#0b8a87; --tint:#e9fbfa}
+#first{--c:#a9d2ff; --c2:#1f6fd6; --tint:#eef6ff}
+#second{--c:#d2c6ff; --c2:#6a4cf0; --tint:#f3f0ff}
+#third{--c:#ffc2d6; --c2:#d6336c; --tint:#fff1f6}
+
+/* ---------- 5. How real ---------- */
+#real{--c:#ffe08a; --c2:#a35d00; --tint:#fffbe6}
+.real-steps{display:grid; grid-template-columns:repeat(4,1fr); gap:10px; margin:6px 0 12px}
+@media (max-width:700px){ .real-steps{grid-template-columns:1fr 1fr} }
+.lvl-btn{font:inherit; font-weight:900; font-size:.82em; border-radius:20px; padding:10px 8px; min-height:64px; cursor:pointer; background:#fff; color:var(--ink); border:4px solid var(--bc); box-shadow:0 5px 0 var(--bc); touch-action:manipulation}
+.lvl-btn[aria-pressed="true"]{background:var(--bc); color:#fff}
+.lvl-btn:active{transform:translateY(3px); box-shadow:0 2px 0 var(--bc)}
+.real-slider-row{display:flex; align-items:center; gap:12px; margin:8px auto 4px}
+.real-end{font-weight:900; font-size:.8em; white-space:nowrap}
+input[type=range]#realRange{
+  -webkit-appearance:none; appearance:none; width:100%; height:28px; border-radius:999px; cursor:pointer; margin:0;
+  background:linear-gradient(90deg,#0b8a87 0%,#0b8a87 20%,#1f6fd6 36%,#1f6fd6 52%,#6a4cf0 66%,#6a4cf0 80%,#d6336c 92%);
+  box-shadow:inset 0 3px 6px rgba(0,0,0,.25);
+}
+input[type=range]#realRange::-webkit-slider-thumb{-webkit-appearance:none; width:58px; height:58px; border-radius:50%; background:#fff; border:8px solid var(--ink); box-shadow:0 4px 0 rgba(0,0,0,.25)}
+input[type=range]#realRange::-moz-range-thumb{width:44px; height:44px; border-radius:50%; background:#fff; border:8px solid var(--ink)}
+.real-card{margin-top:16px; border-radius:28px; padding:18px 22px; background:var(--lvlTint, #fff); border:6px solid var(--lvl, #a35d00); box-shadow:0 8px 0 var(--lvl, #a35d00); transition:border-color .35s, box-shadow .35s, background .35s; text-align:center}
+.real-card .r-emoji{font-size:3em; line-height:1.1}
+.real-card .r-level{display:inline-block; background:var(--lvl); color:#fff; border-radius:999px; padding:4px 20px; font-weight:900; transition:background .35s}
+.real-card h3{margin:8px 0 4px; font-size:1.6em; color:var(--lvl); transition:color .35s}
+.real-card .formula{background:#fff; border-color:var(--lvl); margin:10px 0}
+.real-card .r-ex{display:flex; align-items:center; justify-content:center; gap:12px; font-size:1.1em; font-weight:800}
+.real-card .r-ex .say{background:var(--lvl)}
+.real-card .r-mean{margin:10px 0 0; font-weight:700}
+.real-card.flash{animation:popIn .35s}
+
+/* ---------- 6. Builder ---------- */
+#builder{--c:#b2f2bb; --c2:#1c8f4f; --tint:#ebfbee}
+.type-pick{display:flex; flex-wrap:wrap; gap:10px; justify-content:center; margin:6px 0 10px}
+.type-pick .btn{background:#fff; color:var(--tc); border:4px solid var(--tc); box-shadow:0 5px 0 var(--tc)}
+.type-pick .btn[aria-pressed="true"]{background:var(--tc); color:#fff}
+#bFormula{margin:8px 0 14px}
+.b-label{font-weight:900; font-size:.85em; color:#5a6478; margin:10px 0 4px}
+.answer-line{min-height:96px; border:4px dashed #1c8f4f; border-radius:24px; background:#f6fff7; padding:10px; display:flex; flex-wrap:wrap; gap:10px; align-items:center; justify-content:center}
+.answer-line .empty{color:#8a94a8; font-weight:800}
+.pool{display:flex; flex-wrap:wrap; gap:12px; justify-content:center; margin:8px 0}
+.chunk{
+  font:inherit; font-size:1em; font-weight:800; border-radius:18px; padding:10px 18px; min-height:62px; cursor:pointer; touch-action:manipulation;
+  background:#fff; color:var(--ink); border:4px solid var(--cb, #b2f2bb); box-shadow:0 5px 0 var(--cb, #b2f2bb); transition:transform .08s;
+}
+.chunk.if{--cb:#ffb066}
+.chunk.main{--cb:#7fb8f5}
+.chunk:active{transform:translateY(3px); box-shadow:0 2px 0 var(--cb)}
+.chunk.used{visibility:hidden}
+.answer-line .chunk{background:#fffdf0}
+.answer-line.good{border-style:solid; border-color:#2b9a48; background:#d3f9d8}
+.answer-line.bad{border-style:solid; border-color:#e8303f; background:#ffe8e8; animation:shake .4s}
+@keyframes shake{20%{transform:translateX(-8px)}40%{transform:translateX(8px)}60%{transform:translateX(-5px)}80%{transform:translateX(5px)}}
+#bFeedback{min-height:1.6em; font-weight:900; text-align:center; margin:12px 0 0; font-size:1.05em}
+#bFeedback.good{color:#1c7c3d} #bFeedback.bad{color:#c92a2a}
+.b-count{text-align:center; font-weight:900; color:#1c8f4f; margin:4px 0 0}
+
+/* ---------- 7. Mistakes ---------- */
+#mistakes{--c:#ffc9c9; --c2:#c92a2a; --tint:#fff3f3}
+.mgrid{display:grid; grid-template-columns:1fr 1fr; gap:18px}
+@media (max-width:860px){ .mgrid{grid-template-columns:1fr} }
+.mcard{border-radius:24px; border:4px solid #ffc9c9; background:#fff; padding:14px 18px; box-shadow:0 5px 0 #ffc9c9}
+.mcard h3{margin:0 0 8px; font-size:1.05em}
+.wrong-s, .right-s{border-radius:16px; padding:8px 14px; margin:8px 0; font-weight:800}
+.wrong-s{background:#ffe3e3; text-decoration:line-through; text-decoration-color:rgba(201,42,42,.6); text-decoration-thickness:3px}
+.wrong-s .mk, .right-s .mk{text-decoration:none; display:inline-block; margin-right:6px}
+.right-s{background:#d3f9d8}
+.mcard .why{font-size:.88em; margin:6px 0 0}
+.fix-btn{--bg:#c92a2a; font-size:.8em; min-height:50px; padding:6px 18px}
+
+/* ---------- 8. Quiz ---------- */
+#quiz{--c:#eebefa; --c2:#9c36b5; --tint:#fbf0fd}
+.quiz-box{background:var(--tint); border:4px solid #eebefa; border-radius:26px; padding:16px 18px; margin:14px 0 26px}
+.quiz-box h3{margin:0 0 6px; font-size:1.25em}
+.q-top{display:flex; justify-content:space-between; flex-wrap:wrap; gap:8px; font-weight:900; font-size:.85em}
+.q-prog{height:16px; background:#fff; border-radius:999px; overflow:hidden; margin:8px 0 12px; border:2px solid #eebefa}
+.q-prog div{height:100%; width:0; background:linear-gradient(90deg,#ff8a1f,#ff5fa2,#7b5cff); transition:width .35s}
+.q-text{font-size:1.18em; font-weight:800; margin:6px 0 14px; outline:none}
+.q-type{display:inline-block; font-size:.62em; color:#fff; border-radius:999px; padding:2px 12px; vertical-align:.25em; margin-left:6px}
+.gap{display:inline-block; min-width:4em; border-bottom:5px solid var(--ink); text-align:center; color:var(--key)}
+.opts{display:flex; flex-wrap:wrap; gap:12px}
+.opt{font:inherit; font-weight:800; font-size:.98em; background:#fff; color:var(--ink); border:4px solid #d9a6e8; border-radius:18px; padding:8px 20px; min-height:60px; cursor:pointer; touch-action:manipulation}
+.opt:hover:not(:disabled){background:#f8e6fd}
+.opt.right{background:#d3f9d8; border-color:#2b9a48}
+.opt.wrong{background:#ffe0e0; border-color:#e8303f}
+.opt:disabled{cursor:default}
+.feedback{min-height:1.5em; font-weight:900; margin:12px 0 0}
+.feedback.good{color:#1c7c3d} .feedback.bad{color:#c92a2a}
+.feedback .f2{display:block; color:var(--ink); font-weight:700; font-size:.92em}
+.q-result{text-align:center}
+.q-result .big{font-size:2.4em; font-weight:900; color:var(--c2)}
+.stars{font-size:2em; letter-spacing:.1em}
+
+/* ---------- 9. Summary ---------- */
+#summary{--c:#cfe0ff; --c2:#1f2a44; --tint:#f4f8ff}
+.sum-table{width:100%; border-collapse:separate; border-spacing:0 10px; font-size:.92em}
+.sum-table th{text-align:left; background:#1f2a44; color:#fff; padding:10px 14px}
+.sum-table th:first-child{border-radius:16px 0 0 16px} .sum-table th:last-child{border-radius:0 16px 16px 0}
+.sum-table td{padding:12px 14px; vertical-align:top; background:var(--rowc); border-top:4px solid var(--rowb); border-bottom:4px solid var(--rowb)}
+.sum-table td:first-child{border-left:4px solid var(--rowb); border-radius:18px 0 0 18px; font-weight:900; color:var(--rowt); font-size:1.08em}
+.sum-table td:last-child{border-right:4px solid var(--rowb); border-radius:0 18px 18px 0}
+.sum-table .fm{font-weight:900; color:var(--key)}
+.r-zero{--rowc:#e9fbfa; --rowb:#a8ece9; --rowt:#0b8a87}
+.r-first{--rowc:#eef6ff; --rowb:#a9d2ff; --rowt:#1f6fd6}
+.r-second{--rowc:#f3f0ff; --rowb:#d2c6ff; --rowt:#6a4cf0}
+.r-third{--rowc:#fff1f6; --rowb:#ffc2d6; --rowt:#d6336c}
+@media (max-width:760px){
+  .sum-table thead{position:absolute; width:1px; height:1px; overflow:hidden; clip:rect(0 0 0 0)}
+  .sum-table, .sum-table tbody, .sum-table tr, .sum-table td{display:block; width:100%}
+  .sum-table tr{margin:0 0 14px; border:4px solid var(--rowb); border-radius:20px; overflow:hidden; background:var(--rowc)}
+  .sum-table td, .sum-table td:first-child, .sum-table td:last-child{border:none; border-radius:0; padding:6px 14px}
+  .sum-table td::before{content:attr(data-label); display:block; font-size:.7em; font-weight:900; color:#5a6478; text-transform:uppercase}
+}
+
+footer{text-align:center; padding:10px 16px 40px; font-size:.8em; color:#555; font-weight:700}
+
+/* ---------- Modal ---------- */
+.modal[hidden]{display:none}
+.modal{position:fixed; inset:0; z-index:50; background:rgba(20,30,60,.55); display:grid; place-items:center; padding:16px}
+.modal-card{
+  position:relative; background:#fff; border-radius:30px; width:min(620px, 100%); padding:24px 26px 22px; text-align:center;
+  border:6px solid var(--mc, var(--orange)); box-shadow:0 12px 0 rgba(0,0,0,.18); animation:popIn .28s cubic-bezier(.3,1.6,.6,1);
+  max-height:calc(100vh - 32px); overflow:auto;
+}
+@keyframes popIn{from{transform:scale(.6); opacity:0} to{transform:scale(1); opacity:1}}
+.modal-card .m-emoji{font-size:3em; line-height:1.1}
+.modal-card h3{margin:6px 0 10px; font-size:1.5em; line-height:1.2}
+#mBody{font-size:1em; margin:12px 0 16px; text-align:left}
+#mBody.center{text-align:center}
+.close-x{position:absolute; right:12px; top:12px; width:54px; height:54px; border-radius:50%; border:none; background:#f0f0f5; font-size:1.2em; cursor:pointer; font-weight:900}
+.ladder{list-style:none; padding:0; margin:0}
+.ladder li{border-radius:16px; padding:8px 14px; margin:8px 0; font-weight:800; color:#fff}
+
+/* ================= v2: memes & photos ================= */
+@media (max-width:1600px){ nav.toc a{font-size:.58em; padding:3px 9px} nav.toc{gap:5px} }
+@media (min-width:761px) and (max-width:1500px){ nav.toc .ne{display:none} }
+@media (max-width:1100px){ nav.toc a{font-size:.6em} }
+@media (max-width:760px){ nav.toc a{font-size:.64em} }
+.v2-badge{display:inline-block; background:#fff; color:#d6336c; font-weight:900; border-radius:999px; padding:4px 18px; margin-top:12px; box-shadow:0 4px 0 rgba(0,0,0,.18); font-size:.9em}
+.memes-h{margin:26px 0 0; font-size:1.2em}
+.memes{display:grid; grid-template-columns:1fr 1fr; gap:22px; margin-top:14px}
+.memes.one{grid-template-columns:minmax(0,640px); justify-content:center}
+@media (max-width:860px){ .memes{grid-template-columns:1fr} }
+.meme{margin:0; background:#fff; border:5px solid var(--c, #cfe0ff); border-radius:26px; overflow:hidden; box-shadow:0 7px 0 var(--c, #cfe0ff); display:flex; flex-direction:column}
+.meme-img{position:relative; aspect-ratio:4/3; background:radial-gradient(circle at 50% 40%, #46507a, #141b2e); overflow:hidden}
+.meme-img img{width:100%; height:100%; object-fit:cover; display:block}
+.meme-img.poster img{object-fit:contain; padding:48px 0 48px}
+.mt{position:absolute; left:0; right:0; text-align:center; padding:4px 12px; color:#fff; pointer-events:none;
+  font-family:Impact,"Haettenschweiler","Arial Black","Noto Sans CJK TC","Microsoft JhengHei","PingFang TC",sans-serif; font-weight:900;
+  text-transform:uppercase; font-size:clamp(20px, 1.5vw + 12px, 34px); line-height:1.1; letter-spacing:.02em;
+  text-shadow:2px 2px 0 #000, -2px 2px 0 #000, 2px -2px 0 #000, -2px -2px 0 #000, 0 3px 6px rgba(0,0,0,.8)}
+.mt.top{top:6px} .mt.bottom{bottom:6px}
+.meme-tag{position:absolute; right:10px; top:auto; bottom:10px; background:var(--c2, #1f6fd6); color:#fff; border-radius:999px; padding:1px 12px; font-weight:900; font-size:.56em; box-shadow:0 3px 0 rgba(0,0,0,.25); font-family:"Trebuchet MS",sans-serif}
+.meme-tag.in{position:static; display:inline-block; font-size:.62em; box-shadow:none; margin-bottom:2px}
+.signal{position:absolute; left:10px; top:34%; width:34%; background:#fff; border:4px solid #1f2a44; border-radius:16px; padding:6px; box-shadow:0 4px 0 rgba(0,0,0,.3)}
+.signal img{width:100%; height:auto; display:block}
+.meme figcaption{padding:10px 16px 14px; flex:1}
+.meme .ex{margin:8px 0; box-shadow:none}
+.meme-zh, .bubble, .star-label{font-family:"Trebuchet MS","Noto Sans CJK TC","Microsoft JhengHei","PingFang TC",sans-serif}
+.meme-zh{font-weight:900; margin:4px 0}
+.who{display:block; font-size:.7em; color:#5a6478; font-weight:700; margin-top:2px}
+.meme-note{font-size:.84em; margin:6px 0}
+.meme-src{font-size:.58em; color:#5a6478; margin:8px 0 0; line-height:1.35}
+.meme-src a{color:#5a6478}
+.meme .reveal-btn, .meme .reveal-box{margin-left:0}
+/* star meme */
+.star-meme{display:grid; grid-template-columns:minmax(220px, 320px) 1fr; gap:24px; align-items:start; margin-top:24px;
+  background:linear-gradient(135deg,#fff1f6,#fff8e1); border:6px solid #d6336c; border-radius:30px; padding:18px; box-shadow:0 9px 0 #ffc2d6}
+@media (max-width:760px){ .star-meme{grid-template-columns:1fr} .star-left{max-width:340px; margin:0 auto} }
+.star-poster{position:relative; border-radius:22px; overflow:hidden; border:5px solid #1f2a44; background:#1f2a44; box-shadow:0 6px 0 rgba(0,0,0,.2)}
+.star-poster img{width:100%; height:auto; display:block}
+.star-label{display:inline-block; background:#d6336c; color:#fff; font-weight:900; border-radius:999px; padding:4px 16px; font-size:.78em}
+.bubble{position:relative; background:#fff; border:4px solid #1f2a44; border-radius:24px; padding:12px 18px; font-weight:900; font-size:1.08em; line-height:1.65; margin:14px 0 10px 10px; box-shadow:0 5px 0 rgba(0,0,0,.12)}
+.bubble:before{content:""; position:absolute; left:-26px; top:28px; border:12px solid transparent; border-right:14px solid #1f2a44}
+.star-meaning{font-weight:700; margin:6px 0}
+.star-right .ex{border-color:#ffc2d6; box-shadow:0 4px 0 #ffc2d6}
+.star-right .reveal-btn, .star-right .reveal-box{margin-left:0}
+/* Meme Lab */
+#memelab{--c:#ffd8a8; --c2:#e8590c; --tint:#fff4e6}
+.labs{display:grid; grid-template-columns:1fr 1fr; gap:22px}
+@media (max-width:860px){ .labs{grid-template-columns:1fr} }
+.lab{background:#fff; border:5px solid #ffd8a8; border-radius:26px; overflow:hidden; box-shadow:0 7px 0 #ffd8a8; transition:border-color .3s, box-shadow .3s}
+.lab.solved{border-color:#69db7c; box-shadow:0 7px 0 #69db7c}
+.lab-body{padding:10px 16px 14px}
+.lab-q{font-weight:800; font-size:1.06em; margin:4px 0 10px}
+.lab-q i{color:#5a6478; font-weight:700; font-size:.8em}
+.lab .opt{border-color:#ffc078; font-size:.9em}
+.lab .opt:hover:not(:disabled){background:#fff0e0}
+.lab .opt.right{background:#d3f9d8; border-color:#2b9a48}
+.lab .opt.wrong{background:#ffe0e0; border-color:#e8303f}
+.lab .reveal-btn{margin:10px 0 0}
+.lab-answer{margin-top:8px}
+.lab-answer .ex{margin:6px 0; box-shadow:none; border-color:#69db7c}
+.lab-answer .q-type{font-size:.7em; margin-left:0}
+.lab-score{text-align:center; font-weight:900; font-size:1.15em; color:#e8590c; margin:4px 0 14px}
+/* Credits */
+#credits{--c:#e9ecef; --c2:#495057}
+.credits{font-size:.72em; line-height:1.45; padding-left:1.4em}
+.credits li{margin:8px 0}
+.credits a{color:#1f6fd6; word-break:break-all}
+.cr-meta{color:#5a6478}
+@media print{
+  #memelab, #credits .credits a{display:none !important}
+  .meme-img{aspect-ratio:auto; height:55mm}
+  .meme, .star-meme{break-inside:avoid; box-shadow:none}
+  .star-meme{grid-template-columns:45mm 1fr}
+}
+
+@media (prefers-reduced-motion: reduce){
+  .hero .big-emoji, .hint, .comma-big, .say.speaking{animation:none}
+  .modal-card, .real-card.flash, .answer-line.bad{animation:none}
+  html{scroll-behavior:auto}
+  *{transition-duration:.01ms !important}
+}
+
+/* ---------- Print ---------- */
+@media print{
+  @page{margin:12mm}
+  body{background:#fff; font-size:12pt; -webkit-print-color-adjust:exact; print-color-adjust:exact}
+  header.hero{background:none; color:#1f2a44; padding:0 0 8px}
+  .hero h1{text-shadow:none; font-size:24pt}
+  .hero .big-emoji, .hero-pills, nav.toc, .skip, .modal, .btn, .btn-row, .say, .reveal-btn, .fix-btn, #real, #builder, #quiz, .types4{display:none !important}
+  main{max-width:none; padding:0}
+  section{box-shadow:none; border:2px solid #bbb; border-radius:14px; margin:0 0 12px; padding:12px 16px}
+  section h2{font-size:18pt}
+  .ex, .mcard, .sum-table tr, .formula{break-inside:avoid; box-shadow:none}
+  .reveal-box[hidden], .fix[hidden]{display:block !important}
+  .clause{box-shadow:none}
+  footer{padding:6px}
+  body.print-summary header, body.print-summary main > section:not(#summary){display:none !important}
+  body.print-summary #summary{border:none; padding:0}
+  .sum-table{font-size:11pt}
+  body.print-summary .sum-table{font-size:14pt}
+  body.print-summary section h2{font-size:24pt}
+  .sum-table thead{position:static !important; width:auto !important; height:auto !important; clip:auto !important; display:table-header-group !important}
+  .sum-table{display:table !important} .sum-table tbody{display:table-row-group !important}
+  .sum-table tr{display:table-row !important; border:none !important}
+  .sum-table td{display:table-cell !important; width:auto !important}
+  .sum-table td::before{content:none !important}
+}
+
+/* ---------- If vs Unless extras (self-contained; not shared with p6-pages) ---------- */
+:root{
+  --unless:#dc2626; --ifnot:#1d4ed8; --dosup:#7c3aed; --basev:#0f766e; --commac:#c2410c; --traps:#b45309;
+}
+.kw-u{color:var(--unless); font-weight:900}
+.kw-i{color:var(--ifnot); font-weight:900}
+.kw-d{color:var(--dosup); font-weight:900}
+.kw-b{color:var(--basev); font-weight:900}
+.kw-c{color:var(--commac); font-weight:900}
+.kw-t{color:var(--traps); font-weight:900}
+.yue{margin:.35em 0 1em; font-size:.92em; color:#3d4658}
+.yue .zh{white-space:nowrap; margin-right:.35em}
+.legend{display:flex; flex-wrap:wrap; gap:8px; justify-content:center; margin:12px 0 6px}
+.lg{display:inline-block; color:#fff; font-weight:900; font-size:.68em; border-radius:999px; padding:4px 12px; box-shadow:0 3px 0 rgba(0,0,0,.18)}
+.pair{display:grid; grid-template-columns:1fr auto 1fr; gap:12px; align-items:stretch; margin:16px 0}
+@media (max-width:800px){ .pair{grid-template-columns:1fr; } .pair .same{justify-self:center} }
+.pair-card{border-radius:24px; border:5px solid; padding:12px 16px; background:#fff; box-shadow:0 6px 0 rgba(0,0,0,.08)}
+.pair-card.u{border-color:var(--unless); box-shadow:0 6px 0 #fecaca}
+.pair-card.i{border-color:var(--ifnot); box-shadow:0 6px 0 #bfdbfe}
+.pair-card .tag{display:inline-block; color:#fff; font-weight:900; font-size:.62em; border-radius:999px; padding:2px 10px; margin-bottom:6px}
+.pair-card.u .tag{background:var(--unless)}
+.pair-card.i .tag{background:var(--ifnot)}
+.pair-card p{margin:0; font-weight:800; font-size:1.02em}
+.same{align-self:center; background:#1f2a44; color:#fff; font-weight:900; font-size:.72em; border-radius:999px; padding:8px 12px; text-align:center; white-space:nowrap}
+.board{
+  background:#1f2a44; color:#fff; border-radius:26px; padding:16px 20px; margin:14px 0 18px;
+  box-shadow:0 8px 0 #0f172a; font-weight:900; font-size:clamp(18px, 1.6vw + 12px, 32px); line-height:1.7;
+}
+.board .kicker{display:block; font-size:.48em; letter-spacing:.06em; text-transform:uppercase; color:#ffe08a; margin-bottom:6px}
+.board .line{margin:4px 0}
+.ending{border-bottom:3px dotted #c4b5fd; padding-bottom:0}
+.move{font-size:.55em; color:#c4b5fd; font-weight:800; display:block; line-height:1.3; margin-top:8px}
+.xform{width:100%; border-collapse:separate; border-spacing:0 8px; margin:10px 0 16px; font-size:.92em}
+.xform th{text-align:left; padding:8px 14px; color:#fff; font-size:.85em}
+.xform th:first-child{background:var(--unless); border-radius:16px 0 0 16px}
+.xform th:last-child{background:var(--ifnot); border-radius:0 16px 16px 0}
+.xform td{padding:10px 14px; font-weight:800; vertical-align:top; background:#fff}
+.xform td:first-child{border:4px solid #fecaca; border-right:none; border-radius:16px 0 0 16px}
+.xform td:last-child{border:4px solid #bfdbfe; border-left:none; border-radius:0 16px 16px 0}
+@media (max-width:700px){
+  .xform, .xform tbody, .xform tr, .xform td, .xform th{display:block; width:100%}
+  .xform thead{position:absolute; width:1px; height:1px; overflow:hidden; clip:rect(0 0 0 0)}
+  .xform tr{margin:0 0 12px}
+  .xform td, .xform td:first-child, .xform td:last-child{border:4px solid #eee; border-radius:16px; margin:0 0 6px}
+  .xform td:first-child{border-color:#fecaca}
+  .xform td:last-child{border-color:#bfdbfe}
+  .xform td::before{content:attr(data-label); display:block; font-size:.7em; font-weight:900; margin-bottom:2px}
+  .xform td:first-child::before{color:var(--unless)}
+  .xform td:last-child::before{color:var(--ifnot)}
+}
+.steps{counter-reset:st; list-style:none; padding:0; margin:10px 0}
+.steps li{position:relative; background:var(--tint,#f3eeff); border-left:10px solid var(--dosup); border-radius:18px; padding:10px 16px 10px 56px; margin:10px 0; font-weight:700}
+.steps li::before{counter-increment:st; content:counter(st); position:absolute; left:12px; top:10px; width:1.4em; height:1.4em; border-radius:50%; background:var(--dosup); color:#fff; font-weight:900; display:grid; place-items:center; font-size:.85em}
+.comma-demo{display:grid; grid-template-columns:1fr 1fr; gap:16px; margin:14px 0}
+@media (max-width:800px){ .comma-demo{grid-template-columns:1fr} }
+.cd{border-radius:24px; border:5px solid; padding:14px 16px; background:#fff}
+.cd.yes{border-color:var(--commac); box-shadow:0 6px 0 #fdba74}
+.cd.no{border-color:#64748b; box-shadow:0 6px 0 #cbd5e1}
+.cd .htag{display:inline-block; color:#fff; font-weight:900; font-size:.68em; border-radius:999px; padding:3px 12px; margin-bottom:8px}
+.cd.yes .htag{background:var(--commac)}
+.cd.no .htag{background:#64748b}
+.cd p{margin:0; font-weight:800}
+.big-comma{color:var(--commac); font-size:1.4em; font-weight:900}
+
+#meaning{--c:#ffd3a8; --c2:#d9480f; --tint:#fff4e8}
+#dosupport{--c:#ddd6fe; --c2:#7c3aed; --tint:#f5f3ff}
+#comma{--c:#fed7aa; --c2:#c2410c; --tint:#fff7ed}
+#traps{--c:#fde68a; --c2:#b45309; --tint:#fffbeb}
+#convert{--c:#ffe08a; --c2:#a35d00; --tint:#fffbe6}
+
+.convert-toggle{display:grid; grid-template-columns:1fr 1fr; gap:10px; margin:8px 0 12px}
+.convert-toggle .btn[aria-pressed="true"].u-btn{background:var(--unless); border-color:var(--unless); color:#fff}
+.convert-toggle .btn[aria-pressed="true"].i-btn{background:var(--ifnot); border-color:var(--ifnot); color:#fff}
+.convert-toggle .btn{background:#fff; color:var(--ink); border:4px solid #cbd5e1; box-shadow:0 5px 0 #cbd5e1}
+.sent-pick{display:flex; flex-wrap:wrap; gap:8px; justify-content:center; margin:8px 0}
+.sent-pick .btn{font-size:.78em; min-height:52px; padding:8px 14px; background:#fff; color:var(--ink); border:4px solid #e2e8f0; box-shadow:0 4px 0 #e2e8f0}
+.sent-pick .btn[aria-pressed="true"]{background:#1f2a44; color:#fff; border-color:#1f2a44; box-shadow:0 4px 0 #0f172a}
+#convCard{margin-top:12px; border-radius:28px; padding:18px 22px; text-align:center; border:6px solid var(--mode,#dc2626); box-shadow:0 8px 0 var(--mode,#dc2626); background:#fff; transition:border-color .3s, box-shadow .3s}
+#convCard .c-tag{display:inline-block; background:var(--mode,#dc2626); color:#fff; border-radius:999px; padding:4px 18px; font-weight:900; transition:background .3s}
+#convText{font-size:clamp(20px, 1.8vw + 12px, 34px); font-weight:900; margin:12px 0 8px; line-height:1.45}
+#convEq{font-weight:800; margin:0 0 8px; min-height:1.4em}
+input[type=range]#convRange{
+  -webkit-appearance:none; appearance:none; width:100%; height:28px; border-radius:999px; cursor:pointer; margin:0;
+  background:linear-gradient(90deg,#dc2626 0%,#dc2626 45%,#1d4ed8 55%,#1d4ed8 100%);
+  box-shadow:inset 0 3px 6px rgba(0,0,0,.25);
+}
+input[type=range]#convRange::-webkit-slider-thumb{-webkit-appearance:none; width:58px; height:58px; border-radius:50%; background:#fff; border:8px solid var(--ink); box-shadow:0 4px 0 rgba(0,0,0,.25)}
+input[type=range]#convRange::-moz-range-thumb{width:44px; height:44px; border-radius:50%; background:#fff; border:8px solid var(--ink)}
+.conv-slider-row{display:flex; align-items:center; gap:12px; margin:8px auto 4px}
+.r-unless{--rowc:#fff1f2; --rowb:#fecaca; --rowt:#dc2626}
+.r-ifnot{--rowc:#eff6ff; --rowb:#bfdbfe; --rowt:#1d4ed8}
+.r-do{--rowc:#f5f3ff; --rowb:#ddd6fe; --rowt:#7c3aed}
+.r-comma{--rowc:#fff7ed; --rowb:#fed7aa; --rowt:#c2410c}
+.r-trap{--rowc:#fffbeb; --rowb:#fde68a; --rowt:#b45309}
+.arrow{font-weight:900; color:#5a6478; text-align:center; margin:4px 0}
+
+@media print{
+  #convert, #builder, #quiz, #memelab, .types4{display:none !important}
+}
+
+#convCard.flash{animation:popIn .35s}
+
+/* ---------- So that (purpose) colour key — Daily Notes tokens + contrast cards ---------- */
+:root{
+  --sothat:#dc2626;
+  --iff:#1d4ed8;
+  --unless:#9f1239;
+  --purpose:#15803d;
+  --because:#b45309;
+  --subj:#7c3aed;
+  --soalone:#0369a1;
+}
+.kw-s{color:var(--sothat); font-weight:900; text-decoration:underline; text-underline-offset:3px; text-decoration-thickness:3px}
+.kw-if{color:var(--iff); font-weight:900; text-decoration:underline; text-underline-offset:3px; text-decoration-thickness:3px}
+.kw-u{color:var(--unless); font-weight:900; text-decoration:underline; text-underline-offset:3px; text-decoration-thickness:3px}
+.kw-cw{color:var(--purpose); font-weight:900}
+.kw-bc{color:var(--because); font-weight:900}
+.kw-subj{color:var(--subj); font-weight:900}
+.kw-so{color:var(--soalone); font-weight:900}
+.hero-link{display:inline-block; margin-top:10px; color:#fff; font-weight:800; font-size:.78em; text-decoration:underline; text-underline-offset:3px}
+
+/* Section tints */
+#meaning{--c:#ffd3a8; --c2:#d9480f; --tint:#fff4e8}
+#form{--c:#cfe0ff; --c2:#1f6fd6; --tint:#f4f8ff}
+#examples{--c:#b2f2bb; --c2:#1c8f4f; --tint:#e9fbee}
+#recap{--c:#ffd8a8; --c2:#b45309; --tint:#fff8e8}
+#contrast{--c:#d0bfff; --c2:#6a4cf0; --tint:#f6f0ff}
+#check{--c:#eebefa; --c2:#9c36b5; --tint:#faf0ff}
+#memelab{--c:#ffd8a8; --c2:#e8590c; --tint:#fff4e6}
+#summary{--c:#cfe0ff; --c2:#1f2a44; --tint:#f4f8ff}
+#credits{--c:#e9ecef; --c2:#495057}
+
+/* can / will cards */
+.cw-grid{display:grid; grid-template-columns:1fr 1fr; gap:16px; margin:16px 0}
+@media (max-width:800px){ .cw-grid{grid-template-columns:1fr} }
+.cw-card{border-radius:24px; border:5px solid; padding:14px 18px; background:#fff; box-shadow:0 6px 0 rgba(0,0,0,.08)}
+.cw-card.can{border-color:var(--purpose); box-shadow:0 6px 0 #bbf7d0}
+.cw-card.will{border-color:#0f766e; box-shadow:0 6px 0 #99f6e4}
+.cw-card .tag{display:inline-block; color:#fff; font-weight:900; font-size:.68em; border-radius:999px; padding:3px 12px; margin-bottom:8px}
+.cw-card.can .tag{background:var(--purpose)}
+.cw-card.will .tag{background:#0f766e}
+.cw-card p{margin:0 0 8px; font-weight:800}
+.cw-card .why{font-size:.88em; font-weight:700; color:#3d4658; margin:0}
+
+/* Ask question cards */
+.ask-grid{display:grid; grid-template-columns:1fr 1fr; gap:16px; margin:16px 0 20px}
+@media (max-width:800px){ .ask-grid{grid-template-columns:1fr} }
+.ask{border-radius:26px; padding:16px 18px; color:#fff; box-shadow:0 7px 0 rgba(0,0,0,.18)}
+.ask.cond{background:linear-gradient(135deg,#1d4ed8,#9f1239)}
+.ask.purp{background:linear-gradient(135deg,#dc2626,#15803d)}
+.ask .q-en{font-weight:900; font-size:clamp(22px, 1.8vw + 12px, 34px); line-height:1.2; margin:0 0 6px}
+.ask .q-zh{font-family:"Noto Sans CJK TC","Microsoft JhengHei","PingFang TC","Heiti TC",sans-serif; font-weight:800; font-size:.92em; opacity:.95}
+.ask .uses{margin:10px 0 0; font-weight:800; font-size:.9em}
+
+/* 3-way same-situation triples */
+.triples{display:grid; grid-template-columns:repeat(3,1fr); gap:14px; margin:12px 0 8px}
+@media (max-width:960px){ .triples{grid-template-columns:1fr} }
+.tri{border-radius:24px; border:5px solid; padding:12px 14px 14px; background:#fff; box-shadow:0 6px 0 rgba(0,0,0,.08); display:flex; flex-direction:column; gap:8px}
+.tri.if{border-color:var(--iff); box-shadow:0 6px 0 #bfdbfe}
+.tri.un{border-color:var(--unless); box-shadow:0 6px 0 #fecdd3}
+.tri.st{border-color:var(--sothat); box-shadow:0 6px 0 #fecaca}
+.tri .tag{display:inline-block; color:#fff; font-weight:900; font-size:.62em; border-radius:999px; padding:2px 10px; width:fit-content}
+.tri.if .tag{background:var(--iff)}
+.tri.un .tag{background:var(--unless)}
+.tri.st .tag{background:var(--sothat)}
+.tri .job{font-weight:800; font-size:.72em; color:#5a6478}
+.tri p.sent{margin:0; font-weight:800; font-size:1.02em; line-height:1.45}
+.tri .ask-mini{margin:0; font-weight:800; font-size:.8em}
+
+/* Situation switcher */
+.sit-pick{display:flex; flex-wrap:wrap; gap:8px; justify-content:center; margin:8px 0}
+.sit-pick .btn{font-size:.82em; min-height:52px; padding:8px 16px; background:#fff; color:var(--ink); border:4px solid #e2e8f0; box-shadow:0 4px 0 #e2e8f0}
+.sit-pick .btn[aria-pressed="true"]{background:#1f2a44; color:#fff; border-color:#1f2a44; box-shadow:0 4px 0 #0f172a}
+.form-pick{display:flex; flex-wrap:wrap; gap:10px; justify-content:center; margin:10px 0}
+.form-pick .btn{background:#fff; color:var(--tc); border:4px solid var(--tc); box-shadow:0 5px 0 var(--tc)}
+.form-pick .btn[aria-pressed="true"]{background:var(--tc); color:#fff}
+.sit-card{background:var(--tint); border:4px solid var(--c); border-radius:26px; padding:16px 18px; margin:12px 0}
+.sit-card .sit-q{text-align:center; font-weight:900; font-size:1.15em; margin:8px 0 4px}
+.sit-card .sit-sent{text-align:center; font-weight:800; font-size:clamp(20px, 1.5vw + 12px, 32px); line-height:1.4; margin:8px 0}
+.sit-card .sit-why{text-align:center; font-weight:700; color:#3d4658; margin:6px 0 0}
+
+/* logic callout */
+.logic{background:#f6f0ff; border:4px solid #6a4cf0; border-radius:24px; padding:14px 18px; margin:16px 0}
+.logic h3{margin:0 0 8px; color:#6a4cf0; font-size:1.15em}
+
+/* recap table */
+.job-table{width:100%; border-collapse:separate; border-spacing:0 10px; font-size:.95em; margin:10px 0}
+.job-table th{text-align:left; background:#1f2a44; color:#fff; padding:10px 14px}
+.job-table th:first-child{border-radius:16px 0 0 16px} .job-table th:last-child{border-radius:0 16px 16px 0}
+.job-table td{padding:12px 14px; vertical-align:top; background:var(--rowc); border-top:4px solid var(--rowb); border-bottom:4px solid var(--rowb); font-weight:800}
+.job-table td:first-child{border-left:4px solid var(--rowb); border-radius:18px 0 0 18px}
+.job-table td:last-child{border-right:4px solid var(--rowb); border-radius:0 18px 18px 0}
+.job-table .r-st{--rowc:#fff1f2; --rowb:#fecaca}
+.job-table .r-bc{--rowc:#fff7ed; --rowb:#fed7aa}
+.job-table .r-so{--rowc:#e0f2fe; --rowb:#7dd3fc}
+@media (max-width:760px){
+  .job-table thead{position:absolute; width:1px; height:1px; overflow:hidden; clip:rect(0 0 0 0)}
+  .job-table, .job-table tbody, .job-table tr, .job-table td{display:block; width:100%}
+  .job-table tr{margin:0 0 14px; border:4px solid var(--rowb); border-radius:20px; overflow:hidden; background:var(--rowc)}
+  .job-table td, .job-table td:first-child, .job-table td:last-child{border:none; border-radius:0; padding:6px 14px}
+  .job-table td::before{content:attr(data-label); display:block; font-size:.7em; font-weight:900; color:#5a6478; text-transform:uppercase}
+}
+
+/* 3-panel memes */
+.memes.three{grid-template-columns:repeat(3,1fr)}
+@media (max-width:1100px){ .memes.three{grid-template-columns:1fr} }
+.memes.three .mt{font-size:clamp(15px, 1.05vw + 8px, 22px)}
+.meme-img.tall{aspect-ratio:3/4}
+.meme-img.tall img{object-position:center 40%}
+
+/* optional Visuals boards */
+.optional-art{margin:16px 0 4px; text-align:center}
+.optional-art img{max-width:100%; height:auto; border-radius:20px; border:4px solid var(--c, #cfe0ff); box-shadow:0 6px 0 var(--c, #cfe0ff)}
+.optional-art figcaption{font-size:.7em; color:#5a6478; font-weight:700; margin-top:6px}
+
+/* yesterday bridge */
+.bridge{background:#eef4ff; border:4px dashed #1d4ed8; border-radius:22px; padding:12px 18px; margin:16px 0}
+
+@media print{
+  #memelab, #check, #credits .credits a, .sit-pick, .form-pick, .hero-pills, nav.toc, .btn, .btn-row, .say, .reveal-btn, .optional-art{display:none !important}
+  .meme-img.tall{aspect-ratio:auto; height:70mm}
+  .triples, .ask-grid, .cw-grid, .tri{break-inside:avoid}
+}
+
+
+/* Captioned Visuals stills: captions are already in the picture. Do not crop them. */
+.meme-img.captioned{aspect-ratio:auto; background:#111; max-height:none}
+.meme-img.captioned img,
+.meme-img.captioned video{
+  width:100%; height:auto; object-fit:contain; display:block; vertical-align:middle;
+}
+.meme-img.motion{position:relative; background:#111}
+.meme-img.motion video,
+.meme-img.motion img.motion-still,
+.meme-img.motion img.motion-gif{width:100%; height:auto; display:block}
+.meme-img.motion.is-still video,
+.meme-img.motion.is-still img.motion-gif{display:none !important}
+.meme-img.motion.is-video img.motion-still,
+.meme-img.motion.is-video img.motion-gif{display:none !important}
+.meme-img.motion.is-gif video,
+.meme-img.motion.is-gif img.motion-still{display:none !important}
+@media print{
+  .meme-img.motion video,
+  .meme-img.motion img.motion-gif{display:none !important}
+  .meme-img.motion img.motion-still{display:block !important}
+}
+@media (prefers-reduced-motion: reduce){
+  .meme-img.motion video,
+  .meme-img.motion img.motion-gif{display:none !important}
+  .meme-img.motion img.motion-still{display:block !important}
+}
+
+</style>
+</head>
+<body>
+
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="hero">
+  <div class="big-emoji" aria-hidden="true">🎯</div>
+  <h1>So that (purpose)</h1>
+  <p><b class="kw-s" style="color:#fff;text-decoration-color:#fff">so that</b> names the <b>purpose</b> of an action — why we do it. Let’s compare it with <b class="kw-if" style="color:#fff;text-decoration-color:#fff">if</b> and <b class="kw-u" style="color:#fff;text-decoration-color:#fff">unless</b>. <span class="zh" style="color:#fff">so that 講目的</span></p>
+  <div class="hero-pills">
+    <a href="#meaning" style="background:#d9480f">1 · Meaning</a>
+    <a href="#form" style="background:#1f6fd6">2 · Form</a>
+    <a href="#examples" style="background:#1c8f4f">3 · Examples</a>
+    <a href="#recap" style="background:#b45309">4 · Recap</a>
+    <a href="#contrast" style="background:#6a4cf0">5 · if · unless · so that</a>
+  </div>
+  <div class="v2-badge">🌍 Unit 4 · Save the Earth · 4 Dec 2026</div>
+  <div><a class="hero-link" href="https://cheungchetoo-svg.github.io/hcy-daily-notes/lessons/2026-12-02-if-vs-unless.html">↩️ Yesterday: If vs Unless 互動教學頁</a></div>
+</header>
+
+<nav class="toc" aria-label="Sections">
+  <a href="#meaning">1 <span class="ne" aria-hidden="true">💡</span> Meaning</a>
+  <a href="#form">2 <span class="ne" aria-hidden="true">🧩</span> Form</a>
+  <a href="#examples">3 <span class="ne" aria-hidden="true">📸</span> Examples</a>
+  <a href="#recap">4 <span class="ne" aria-hidden="true">🔁</span> Recap</a>
+  <a href="#contrast" class="star">5 <span class="ne" aria-hidden="true">⚖️</span> if · unless · so that</a>
+  <a href="#memelab" class="star">6 <span class="ne" aria-hidden="true">🤣</span> Meme Lab</a>
+  <a href="#check" class="star">7 <span class="ne" aria-hidden="true">❓</span> Check</a>
+  <a href="#summary">8 <span class="ne" aria-hidden="true">📋</span> Summary</a>
+  <a href="#credits"><span class="ne" aria-hidden="true">📸</span> Credits</a>
+</nav>
+
+<main id="main">
+
+<!-- ================= 1. MEANING ================= -->
+<section id="meaning" aria-labelledby="h-meaning">
+  <h2 id="h-meaning"><span class="num">1</span>so that = purpose 💡</h2>
+  <p class="lead"><b class="kw-s">so that</b> answers “why / for what purpose?”. It names the intended result of the action, which may not have happened yet.</p>
+  <p class="yue"><span class="zh">粵</span><b class="kw-s">so that</b> 講目的（想做到咩），唔係已經發生咗嘅原因。</p>
+
+  <div class="legend" aria-label="Colour key">
+    <span class="lg" style="background:#dc2626">so that</span>
+    <span class="lg" style="background:#1d4ed8">if</span>
+    <span class="lg" style="background:#9f1239">unless</span>
+    <span class="lg" style="background:#15803d">can / will</span>
+    <span class="lg" style="background:#7c3aed">subject</span>
+    <span class="lg" style="background:#b45309">because</span>
+    <span class="lg" style="background:#0369a1">so (alone)</span>
+  </div>
+
+  <div class="formula" role="img" aria-label="so that names the purpose of an action">
+    <b class="kw-s">so that</b> = purpose 目的
+    <span class="f-sub">Ask: “For what purpose?” · 「為咗咩呀？」</span>
+  </div>
+
+  <ul class="facts">
+    <li>The <b>action</b> is what we do now (or choose to do).</li>
+    <li>The <b>purpose</b> is the result we <b>want</b>. It is intended. It may still be in the future.</li>
+    <li>That is different from a <b class="kw-bc">reason</b> that is <b>already true</b>. A fact that has already happened uses <b class="kw-bc">because</b>, not <b class="kw-s">so that</b>.</li>
+  </ul>
+
+  <figure class="optional-art" hidden data-slot="images/board-meaning.png">
+    <img alt="Teaching board: so that names a purpose" width="1160" height="700">
+    <figcaption>Visuals board · meaning</figcaption>
+  </figure>
+</section>
+
+<!-- ================= 2. FORM ================= -->
+<section id="form" aria-labelledby="h-form">
+  <h2 id="h-form"><span class="num">2</span>The formula 🧩</h2>
+  <p class="lead">Write the action first, then <b class="kw-s">so that</b>, then a <b class="kw-subj">subject</b>, then <b class="kw-cw">can</b> or <b class="kw-cw">will</b>, then the purpose.</p>
+  <p class="yue"><span class="zh">粵</span>先寫動作，再寫 <b class="kw-s">so that</b>，後面一定要有主語（<b class="kw-subj">subject</b>），再用 <b class="kw-cw">can</b> 或者 <b class="kw-cw">will</b> 講目的。</p>
+
+  <div class="formula" role="img" aria-label="action plus so that plus subject plus can or will plus purpose">
+    action <span class="f-part"><b class="kw-s">so that</b> + <b class="kw-subj">subject</b> + <b class="kw-cw">can / will</b></span> purpose
+    <span class="f-sub">After <b class="kw-s">so that</b> there must be a subject. <span class="zh">so that 後面一定要有主語（subject）。</span></span>
+  </div>
+
+  <div class="cw-grid">
+    <div class="cw-card can">
+      <span class="tag">can · ability / opportunity</span>
+      <p>EN <b class="kw-cw">can</b>: the action makes the purpose possible (ability / opportunity).</p>
+      <p class="why"><span class="zh">粵</span><b class="kw-cw">can</b>：呢個動作令目的做得到（能力或者機會）。</p>
+    </div>
+    <div class="cw-card will">
+      <span class="tag">will · intended future result</span>
+      <p>EN <b class="kw-cw">will</b>: the action is intended to bring about a future result.</p>
+      <p class="why"><span class="zh">粵</span><b class="kw-cw">will</b>：呢個動作想帶出一個將來嘅結果。</p>
+    </div>
+  </div>
+
+  <div class="note tip">
+    <b>Look at the subject.</b> The subject after <b class="kw-s">so that</b> can be the same person (<b class="kw-subj">we</b> close the tap so that <b class="kw-subj">we</b> can…) or a different person (the class sorts the bottles so that <b class="kw-subj">the cleaners</b> can…). Never drop the subject.
+  </div>
+
+  <figure class="optional-art" hidden data-slot="images/board-form.png">
+    <img alt="Teaching board: so that formula with subject and can or will" width="1160" height="700">
+    <figcaption>Visuals board · form</figcaption>
+  </figure>
+</section>
+
+<!-- ================= 3. EXAMPLES ================= -->
+<section id="examples" aria-labelledby="h-examples">
+  <h2 id="h-examples"><span class="num">3</span>Worked examples 📸</h2>
+  <p class="lead">Read each sentence. Find the <b>action</b>, the <b class="kw-subj">subject</b> after <b class="kw-s">so that</b>, and whether we use <b class="kw-cw">can</b> or <b class="kw-cw">will</b>.</p>
+  <p class="yue"><span class="zh">粵</span>每句先搵動作，再搵 <b class="kw-s">so that</b> 後面嘅主語，同埋用緊 <b class="kw-cw">can</b> 定 <b class="kw-cw">will</b>。</p>
+
+  <div class="ex"><p class="ex-t">We close the tap tightly <b class="kw-s">so that</b> <b class="kw-subj">we</b> <b class="kw-cw">can</b> save water.</p><button class="say" type="button" aria-label="Listen">🔊</button></div>
+  <p class="meme-note" style="margin-top:-4px">💡 Purpose · <b class="kw-cw">can</b> — closing the tap tightly makes saving water <b>possible</b>.</p>
+
+  <div class="ex"><p class="ex-t">Bring a cloth bag <b class="kw-s">so that</b> <b class="kw-subj">you</b> <b class="kw-cw">will</b> not need a plastic one.</p><button class="say" type="button" aria-label="Listen">🔊</button></div>
+  <p class="meme-note" style="margin-top:-4px">💡 Purpose · <b class="kw-cw">will</b> — we bring the bag because we <b>intend</b> this future result: you will not need a plastic bag.</p>
+
+  <div class="ex"><p class="ex-t">The class sorts the bottles <b class="kw-s">so that</b> <b class="kw-subj">the cleaners</b> <b class="kw-cw">can</b> recycle them.</p><button class="say" type="button" aria-label="Listen">🔊</button></div>
+  <p class="meme-note" style="margin-top:-4px">💡 Purpose · <b class="kw-cw">can</b> — sorting gives the cleaners the <b>opportunity</b> to recycle. The subject after <b class="kw-s">so that</b> is a different person: <b class="kw-subj">the cleaners</b>.</p>
+
+  <div class="ex"><p class="ex-t">I switch off the monitor <b class="kw-s">so that</b> <b class="kw-subj">I</b> <b class="kw-cw">can</b> save energy.</p><button class="say" type="button" aria-label="Listen">🔊</button></div>
+  <p class="meme-note" style="margin-top:-4px">💡 Purpose · <b class="kw-cw">can</b> — switching the monitor off makes saving energy possible.</p>
+
+  <h3 style="margin-top:22px">Two more Unit 4 sentences</h3>
+  <div class="ex"><p class="ex-t">Label the bins clearly <b class="kw-s">so that</b> <b class="kw-subj">students</b> <b class="kw-cw">will</b> put rubbish in the right place.</p><button class="say" type="button" aria-label="Listen">🔊</button></div>
+  <div class="ex"><p class="ex-t">We walk to the park <b class="kw-s">so that</b> <b class="kw-subj">we</b> <b class="kw-cw">can</b> cut car smoke.</p><button class="say" type="button" aria-label="Listen">🔊</button></div>
+
+  <h3 class="memes-h">🤣 Remember it with memes &amp; photos!</h3>
+  <div class="memes one">
+<figure class="meme">
+  <div class="meme-img captioned motion is-video">
+    <video autoplay muted loop playsinline preload="metadata" poster="images/purpose-close-tap.jpg" aria-label="A drop falls from a dripping tap, then the spout stays dry.">
+      <source src="media/purpose-close-tap.mp4" type="video/mp4">
+    </video>
+    <img class="motion-still" src="images/purpose-close-tap.jpg" alt="A dripping chrome tap. Captions: A dripping tap… Close it tightly so that we can save water.">
+    <img class="motion-gif" alt="" data-src="media/purpose-close-tap.gif" hidden>
+  </div>
+  <figcaption>
+    <div class="ex"><p class="ex-t">We close the tap tightly <b class="kw-s">so that</b> we <b class="kw-cw">can</b> save water.</p><button class="say" type="button" aria-label="Listen">🔊</button></div>
+    <p class="meme-note">💧 Action: close the tap tightly. Purpose: we <b class="kw-cw">can</b> save water.</p>
+    <p class="meme-src">📷 Nicole-Koehler · CC BY-SA 3.0 · <a href="#credits">Credits</a></p>
+  </figcaption>
+</figure>
+  </div>
+
+  <div class="memes">
+<figure class="meme">
+  <div class="meme-img captioned"><img src="images/purpose-cloth-bag.jpg" alt="A Hong Kong PriceRite reusable shopping bag. Captions: At the shop… Bring a cloth bag so that you will not need a plastic one."></div>
+  <figcaption>
+    <div class="ex"><p class="ex-t">Bring a cloth bag <b class="kw-s">so that</b> you <b class="kw-cw">will</b> not need a plastic one.</p><button class="say" type="button" aria-label="Listen">🔊</button></div>
+    <p class="meme-note">🛍️ Action: bring a cloth bag. Intended future result: you <b class="kw-cw">will</b> not need a plastic bag.</p>
+    <p class="meme-src">📷 Tawbabolve · CC BY-SA 3.0 · a Hong Kong reusable bag · <a href="#credits">Credits</a></p>
+  </figcaption>
+</figure>
+
+<figure class="meme">
+  <div class="meme-img captioned"><img src="images/purpose-sort-bottles.jpg" alt="Three labelled recycling bins, including glass and plastic bottles. Captions: Sort the bottles… so that the cleaners can recycle them."></div>
+  <figcaption>
+    <div class="ex"><p class="ex-t">The class sorts the bottles <b class="kw-s">so that</b> <b class="kw-subj">the cleaners</b> <b class="kw-cw">can</b> recycle them.</p><button class="say" type="button" aria-label="Listen">🔊</button></div>
+    <p class="meme-note">♻️ Don’t forget the subject: <b class="kw-subj">the cleaners</b> come after <b class="kw-s">so that</b>.</p>
+    <p class="meme-src">📷 epSos.de · CC BY 2.0 · <a href="#credits">Credits</a></p>
+  </figcaption>
+</figure>
+
+<figure class="meme">
+  <div class="meme-img captioned"><img src="images/purpose-switch-monitor.jpg" alt="A university computer desk with the monitor on and a Save Energy sign. Captions: Switch it off… so that you can save energy."></div>
+  <figcaption>
+    <div class="ex"><p class="ex-t">I switch off the monitor <b class="kw-s">so that</b> I <b class="kw-cw">can</b> save energy.</p><button class="say" type="button" aria-label="Listen">🔊</button></div>
+    <p class="meme-note">🖥️ The sign says SAVE ENERGY. This photo is from the Kate Edger Information Commons, University of Auckland — not a Hong Kong classroom.</p>
+    <p class="meme-src">📷 Richard001 · public domain · <a href="#credits">Credits</a></p>
+  </figcaption>
+</figure>
+  </div>
+</section>
+
+<!-- ================= 4. RECAP ================= -->
+<section id="recap" aria-labelledby="h-recap">
+  <h2 id="h-recap"><span class="num">4</span>so that, because, and so 🔁</h2>
+  <p class="lead">We already met this contrast on <a href="https://cheungchetoo-svg.github.io/hcy-daily-notes/lessons/2026-12-02.html">2 December Daily Notes</a>. Here is the same logic, ready to teach with.</p>
+  <p class="yue"><span class="zh">粵</span>呢部分同 2 日嘅筆記一致：<b class="kw-s">so that</b> 講目的，<b class="kw-bc">because</b> 講已經係真嘅原因，單獨 <b class="kw-so">so</b> 多數講結果。</p>
+
+  <table class="job-table">
+    <thead><tr><th>Form</th><th>Job</th><th>Example</th></tr></thead>
+    <tbody>
+      <tr class="r-st">
+        <td data-label="Form"><b class="kw-s">so that</b> + subject + <b class="kw-cw">can / will</b></td>
+        <td data-label="Job">purpose 目的</td>
+        <td data-label="Example">We close the tap tightly <b class="kw-s">so that</b> we <b class="kw-cw">can</b> save water.</td>
+      </tr>
+      <tr class="r-bc">
+        <td data-label="Form"><b class="kw-bc">because</b> + fact</td>
+        <td data-label="Job">reason 原因（已經係真）</td>
+        <td data-label="Example">The pond is cloudy <b class="kw-bc">because</b> people left snack packets in the water.</td>
+      </tr>
+      <tr class="r-so">
+        <td data-label="Form"><b class="kw-so">so</b> (alone)</td>
+        <td data-label="Job">result 結果</td>
+        <td data-label="Example">It rained heavily, <b class="kw-so">so</b> the picnic was cancelled.</td>
+      </tr>
+    </tbody>
+  </table>
+
+  <div class="mcard" style="border-color:#b45309;box-shadow:0 5px 0 #fed7aa">
+    <h3>⚠️ Trap</h3>
+    <p>EN A reason that is already true uses <b class="kw-bc">because</b>, not <b class="kw-s">so that</b>.</p>
+    <p class="yue" style="margin-bottom:.4em"><span class="zh">粵</span>已經發生咗嘅原因，用 <b class="kw-bc">because</b>，唔好用 <b class="kw-s">so that</b>。</p>
+    <p class="wrong-s"><span class="mk">❌</span> The pond is cloudy <b class="kw-s">so that</b> people left snack packets there.</p>
+    <p class="right-s"><span class="mk">✅</span> The pond is cloudy <b class="kw-bc">because</b> people left snack packets there.</p>
+    <p class="why">EN <b class="kw-bc">because</b> explains why something is already true. <b class="kw-s">so that</b> explains the purpose of doing something, and that purpose need not have happened yet. <b class="kw-so">so</b> alone usually means the result.</p>
+    <p class="yue" style="margin-bottom:0"><span class="zh">粵</span><b class="kw-bc">because</b> 解釋「點解會咁」（原因已發生）； <b class="kw-s">so that</b> 解釋「做呢樣係為咗」（目的未必要已發生）；單獨 <b class="kw-so">so</b> 多數係「所以，結果係」。</p>
+  </div>
+
+  <h3 class="memes-h">🤣 Remember the trap with a photo!</h3>
+  <div class="memes one">
+<figure class="meme">
+  <div class="meme-img captioned"><img src="images/reason-cloudy-pond.jpg" alt="A polluted channel with litter on the bank and in the water. Captions: The water is cloudy… because people left litter there (not so that)."></div>
+  <figcaption>
+    <div class="ex"><p class="ex-t">The pond is cloudy <b class="kw-bc">because</b> people left snack packets in the water.</p><button class="say" type="button" aria-label="Listen">🔊</button></div>
+    <p class="meme-note">🚫 The litter is already there. That is a <b>reason</b>, not a purpose. Use <b class="kw-bc">because</b>. This photo is a channel near VUDA Park beach, Visakhapatnam — not a Hong Kong school pond.</p>
+    <p class="meme-src">📷 Adityamadhav83 · CC BY-SA 4.0 · <a href="#credits">Credits</a></p>
+  </figcaption>
+</figure>
+  </div>
+
+  <figure class="optional-art" hidden data-slot="images/board-recap.png">
+    <img alt="Teaching board: so that versus because versus so" width="1160" height="700">
+    <figcaption>Visuals board · recap</figcaption>
+  </figure>
+</section>
+
+<!-- ================= 5. CONTRAST (main new part) ================= -->
+<section id="contrast" aria-labelledby="h-contrast">
+  <h2 id="h-contrast"><span class="num">5</span>if, unless, and so that ⚖️</h2>
+  <p class="lead">This is today’s key comparison. <b class="kw-if">if</b> and <b class="kw-u">unless</b> name a <b>condition</b>. <b class="kw-s">so that</b> names a <b>purpose</b>. They do not do the same job, so we must not mix them.</p>
+  <p class="yue"><span class="zh">粵</span><b class="kw-if">if</b> 同 <b class="kw-u">unless</b> 講條件（在咩情況下）。<b class="kw-s">so that</b> 講目的（做呢樣係為咗）。唔可以調亂嚟用。</p>
+
+  <div class="ask-grid">
+    <div class="ask cond">
+      <p class="q-en">Under what condition?</p>
+      <p class="q-zh">在咩條條件下？</p>
+      <p class="uses">Use <b>if</b> or <b>unless</b></p>
+    </div>
+    <div class="ask purp">
+      <p class="q-en">For what purpose?</p>
+      <p class="q-zh">為咗咩呀？</p>
+      <p class="uses">Use <b>so that</b></p>
+    </div>
+  </div>
+
+  <div class="logic">
+    <h3>Think about the job of the clause</h3>
+    <p>A <b>condition</b> is the situation that must be true (or must not be true) for a result to happen. We are not yet saying why someone chooses to act. We are saying <b>when</b> the result happens.</p>
+    <p><b class="kw-if">if</b> introduces that condition. <b class="kw-u">unless</b> means <b class="kw-if">if not</b> — the same idea, with an affirmative condition after <b class="kw-u">unless</b>. (We practised this yesterday: <a href="https://cheungchetoo-svg.github.io/hcy-daily-notes/lessons/2026-12-02-if-vs-unless.html">If vs Unless</a>.)</p>
+    <p style="margin-bottom:0">A <b>purpose</b> is different. We start from an <b>action we take</b>, and we name the result we <b>want</b>. That wanted result may not have happened yet. Only <b class="kw-s">so that</b> does this job.</p>
+  </div>
+  <p class="yue"><span class="zh">粵</span>條件係「喺呢個情況底下，結果會點」。目的係「我哋做呢個動作，係想達到咩」。一個講情況，一個講用意，唔係同一個問題。</p>
+
+  <!-- Situation A -->
+  <h3>Same situation A · lunch boxes</h3>
+  <p>One playground, one action — three different jobs for the grammar.</p>
+
+  <div class="triples">
+    <article class="tri if">
+      <span class="tag">if · condition</span>
+      <p class="job">Ask: Under what condition?</p>
+      <p class="sent"><b class="kw-if">If</b> we pick up the lunch boxes, the playground will be tidy.</p>
+      <p class="ask-mini">條件：we pick up the lunch boxes → 結果：the playground will be tidy.</p>
+    </article>
+    <article class="tri un">
+      <span class="tag">unless · if not</span>
+      <p class="job">Ask: Under what condition? (if not)</p>
+      <p class="sent"><b class="kw-u">Unless</b> we pick up the lunch boxes, the playground will stay messy.</p>
+      <p class="ask-mini">呢句你哋 2 日已經學過：<b class="kw-u">unless</b> = <b class="kw-if">if</b> we do <b>not</b> pick them up.</p>
+    </article>
+    <article class="tri st">
+      <span class="tag">so that · purpose</span>
+      <p class="job">Ask: For what purpose?</p>
+      <p class="sent">We pick up the lunch boxes <b class="kw-s">so that</b> the playground <b class="kw-cw">can</b> stay tidy.</p>
+      <p class="ask-mini">我哋揀咗做呢個動作，係<b>為咗</b>個操場可以保持整潔。</p>
+    </article>
+  </div>
+  <div class="btn-row">
+    <div class="ex" style="width:100%"><p class="ex-t">If we pick up the lunch boxes, the playground will be tidy.</p><button class="say" type="button" aria-label="Listen">🔊</button></div>
+  </div>
+  <div class="btn-row">
+    <div class="ex" style="width:100%"><p class="ex-t">Unless we pick up the lunch boxes, the playground will stay messy.</p><button class="say" type="button" aria-label="Listen">🔊</button></div>
+  </div>
+  <div class="btn-row">
+    <div class="ex" style="width:100%"><p class="ex-t">We pick up the lunch boxes so that the playground can stay tidy.</p><button class="say" type="button" aria-label="Listen">🔊</button></div>
+  </div>
+
+  <h3 class="memes-h">🤣 Three captions, one photo · Situation A</h3>
+  <div class="memes three">
+<figure class="meme">
+  <div class="meme-img captioned"><img src="images/contrast-playground-if.jpg" alt="A red monkey-face lunch box. Captions: If we pick up the lunch boxes… the playground will be tidy."></div>
+  <figcaption>
+    <div class="ex"><p class="ex-t"><b class="kw-if">If</b> we pick up the lunch boxes, the playground will be tidy.</p><button class="say" type="button" aria-label="Listen">🔊</button></div>
+    <p class="meme-note">Under what condition will the playground be tidy?</p>
+    <p class="meme-src">📷 Melissa (anotherlunch.com) · CC BY 2.0 · <a href="#credits">Credits</a></p>
+  </figcaption>
+</figure>
+<figure class="meme">
+  <div class="meme-img captioned"><img src="images/contrast-playground-unless.jpg" alt="A red monkey-face lunch box. Captions: Unless we pick up the lunch boxes… the playground will stay messy."></div>
+  <figcaption>
+    <div class="ex"><p class="ex-t"><b class="kw-u">Unless</b> we pick up the lunch boxes, the playground will stay messy.</p><button class="say" type="button" aria-label="Listen">🔊</button></div>
+    <p class="meme-note">Same situation, the other way: if we do <b>not</b> pick them up.</p>
+    <p class="meme-src">📷 Melissa (anotherlunch.com) · CC BY 2.0 · <a href="#credits">Credits</a></p>
+  </figcaption>
+</figure>
+<figure class="meme">
+  <div class="meme-img captioned motion is-video">
+    <video autoplay muted loop playsinline preload="metadata" poster="images/contrast-playground-so-that.jpg" aria-label="A lunch box is picked up from the table, for the purpose of keeping the playground tidy.">
+      <source src="media/contrast-playground-so-that.mp4" type="video/mp4">
+    </video>
+    <img class="motion-still" src="images/contrast-playground-so-that.jpg" alt="A red monkey-face lunch box. Captions: We pick up the lunch boxes… so that the playground can stay tidy.">
+    <img class="motion-gif" alt="" data-src="media/contrast-playground-so-that.gif" hidden>
+  </div>
+  <figcaption>
+    <div class="ex"><p class="ex-t">We pick up the lunch boxes <b class="kw-s">so that</b> the playground <b class="kw-cw">can</b> stay tidy.</p><button class="say" type="button" aria-label="Listen">🔊</button></div>
+    <p class="meme-note">We do the action <b>for this purpose</b>.</p>
+    <p class="meme-src">📷 Melissa (anotherlunch.com) · CC BY 2.0 · <a href="#credits">Credits</a></p>
+  </figcaption>
+</figure>
+  </div>
+  <div class="memes one">
+<figure class="meme">
+  <div class="meme-img captioned"><img src="images/contrast-playground-triple.jpg" alt="Three side-by-side lunch-box memes: if, unless, and so that."></div>
+  <figcaption>
+    <p class="meme-note">The same photo, three jobs: condition, if not, and purpose.</p>
+    <p class="meme-src">📷 Melissa (anotherlunch.com) · CC BY 2.0 · <a href="#credits">Credits</a></p>
+  </figcaption>
+</figure>
+  </div>
+
+  <!-- Situation B -->
+  <h3 style="margin-top:28px">Same situation B · the stream</h3>
+  <p>One stream, one idea about clean water — again, three different jobs.</p>
+
+  <div class="triples">
+    <article class="tri if">
+      <span class="tag">if · condition</span>
+      <p class="job">Ask: Under what condition?</p>
+      <p class="sent">Fish cannot live in this stream <b class="kw-if">if</b> the water is not clean.</p>
+      <p class="ask-mini">條件：the water is not clean → 結果：fish cannot live here.</p>
+    </article>
+    <article class="tri un">
+      <span class="tag">unless · if not</span>
+      <p class="job">Ask: Under what condition? (if not)</p>
+      <p class="sent">Fish cannot live in this stream <b class="kw-u">unless</b> the water is clean.</p>
+      <p class="ask-mini">同 2 日嗰句一樣：<b class="kw-u">unless</b> the water is clean = <b class="kw-if">if</b> the water is <b>not</b> clean.</p>
+    </article>
+    <article class="tri st">
+      <span class="tag">so that · purpose</span>
+      <p class="job">Ask: For what purpose?</p>
+      <p class="sent">We keep the stream clean <b class="kw-s">so that</b> fish <b class="kw-cw">can</b> live there.</p>
+      <p class="ask-mini">我哋採取行動，<b>為咗</b>魚可以喺度住。</p>
+    </article>
+  </div>
+  <div class="btn-row">
+    <div class="ex" style="width:100%"><p class="ex-t">Fish cannot live in this stream if the water is not clean.</p><button class="say" type="button" aria-label="Listen">🔊</button></div>
+  </div>
+  <div class="btn-row">
+    <div class="ex" style="width:100%"><p class="ex-t">Fish cannot live in this stream unless the water is clean.</p><button class="say" type="button" aria-label="Listen">🔊</button></div>
+  </div>
+  <div class="btn-row">
+    <div class="ex" style="width:100%"><p class="ex-t">We keep the stream clean so that fish can live there.</p><button class="say" type="button" aria-label="Listen">🔊</button></div>
+  </div>
+
+  <h3 class="memes-h">🤣 Three captions, one photo · Situation B</h3>
+  <div class="memes three">
+<figure class="meme">
+  <div class="meme-img captioned"><img src="images/contrast-stream-if.jpg" alt="A brook trout in a clear stream. Captions: Fish cannot live in this stream… if the water is not clean."></div>
+  <figcaption>
+    <div class="ex"><p class="ex-t">Fish cannot live in this stream <b class="kw-if">if</b> the water is not clean.</p><button class="say" type="button" aria-label="Listen">🔊</button></div>
+    <p class="meme-note">Under what condition can the fish not live here?</p>
+    <p class="meme-src">📷 Eric Engbretson, USFWS · Public domain · <a href="#credits">Credits</a></p>
+  </figcaption>
+</figure>
+<figure class="meme">
+  <div class="meme-img captioned"><img src="images/contrast-stream-unless.jpg" alt="A brook trout in a clear stream. Captions: Fish cannot live in this stream… unless the water is clean."></div>
+  <figcaption>
+    <div class="ex"><p class="ex-t">Fish cannot live in this stream <b class="kw-u">unless</b> the water is clean.</p><button class="say" type="button" aria-label="Listen">🔊</button></div>
+    <p class="meme-note">Same meaning as the <b class="kw-if">if</b> sentence, with an affirmative condition.</p>
+    <p class="meme-src">📷 Eric Engbretson, USFWS · Public domain · <a href="#credits">Credits</a></p>
+  </figcaption>
+</figure>
+<figure class="meme">
+  <div class="meme-img captioned motion is-video">
+    <video autoplay muted loop playsinline preload="metadata" poster="images/contrast-stream-so-that.jpg" aria-label="Murky water becomes clear so that fish can live in the stream.">
+      <source src="media/contrast-stream-so-that.mp4" type="video/mp4">
+    </video>
+    <img class="motion-still" src="images/contrast-stream-so-that.jpg" alt="A brook trout in a stream. Captions: We keep the stream clean… so that fish can live there.">
+    <img class="motion-gif" alt="" data-src="media/contrast-stream-so-that.gif" hidden>
+  </div>
+  <figcaption>
+    <div class="ex"><p class="ex-t">We keep the stream clean <b class="kw-s">so that</b> fish <b class="kw-cw">can</b> live there.</p><button class="say" type="button" aria-label="Listen">🔊</button></div>
+    <p class="meme-note">Now we take action, and we name the purpose.</p>
+    <p class="meme-src">📷 Eric Engbretson, USFWS · Public domain · <a href="#credits">Credits</a></p>
+  </figcaption>
+</figure>
+  </div>
+  <div class="memes one">
+<figure class="meme">
+  <div class="meme-img captioned"><img src="images/contrast-stream-triple.jpg" alt="Three side-by-side stream memes: if, unless, and so that."></div>
+  <figcaption>
+    <p class="meme-note">The same photo, three jobs: condition, if not, and purpose.</p>
+    <p class="meme-src">📷 Eric Engbretson, USFWS · Public domain · <a href="#credits">Credits</a></p>
+  </figcaption>
+</figure>
+  </div>
+
+  <div class="bridge">
+    <p style="margin:0 0 8px"><b>From yesterday, said as a purpose.</b> You already know: <b class="kw-u">Unless</b> we bring our own bottles, we will buy more plastic ones.</p>
+    <div class="ex" style="box-shadow:none;margin:8px 0"><p class="ex-t">We bring our own bottles <b class="kw-s">so that</b> we <b class="kw-cw">will</b> not buy more plastic ones.</p><button class="say" type="button" aria-label="Listen">🔊</button></div>
+    <p style="margin:0 0 10px" class="meme-note">The <b class="kw-u">unless</b> sentence names the condition that leads to buying plastic. The <b class="kw-s">so that</b> sentence names why we bring our own bottles.</p>
+    <figure class="meme" style="max-width:420px;margin:0 auto">
+      <div class="meme-img"><img src="images/metal-bottles.jpg" alt="Two reusable metal water bottles, one silver and one blue, standing on a table"><span class="mt top" aria-hidden="true">BRING YOUR OWN BOTTLES…</span><span class="mt bottom" aria-hidden="true">SO THAT YOU WILL NOT BUY MORE PLASTIC ONES</span></div>
+      <figcaption>
+        <span class="meme-tag in">📸 Real photo</span>
+        <p class="meme-src">📷 Amraepowell · CC0 · reused from If vs Unless · <a href="#credits">Credits</a></p>
+      </figcaption>
+    </figure>
+  </div>
+
+  <h3 style="margin-top:22px">Try it · same situation, three forms</h3>
+  <p>Pick a situation, then tap <b class="kw-if">if</b>, <b class="kw-u">unless</b> or <b class="kw-s">so that</b>. Watch how the question — and the sentence — changes.</p>
+  <div class="sit-pick" id="sitPick" role="group" aria-label="Choose a situation">
+    <button class="btn" type="button" data-sit="A" aria-pressed="true">A · lunch boxes</button>
+    <button class="btn" type="button" data-sit="B" aria-pressed="false">B · the stream</button>
+  </div>
+  <div class="form-pick" id="formPick" role="group" aria-label="Choose if, unless or so that">
+    <button class="btn" type="button" data-form="if" aria-pressed="false" style="--tc:#1d4ed8">if</button>
+    <button class="btn" type="button" data-form="unless" aria-pressed="false" style="--tc:#9f1239">unless</button>
+    <button class="btn" type="button" data-form="sothat" aria-pressed="true" style="--tc:#dc2626">so that</button>
+  </div>
+  <div class="sit-card" id="sitCard" aria-live="polite">
+    <p class="sit-q" id="sitQ"></p>
+    <p class="sit-sent" id="sitSent"></p>
+    <p class="sit-why" id="sitWhy"></p>
+    <div class="btn-row"><button class="say" type="button" id="sitSay" aria-label="Listen to the sentence" style="--c2:#6a4cf0">🔊</button></div>
+  </div>
+
+  <div class="note warn">
+    <b>Do not mix them.</b> ❌ <i>We pick up the lunch boxes unless the playground can stay tidy.</i> and ❌ <i>Fish cannot live in this stream so that the water is not clean.</i> are both confused. The first needs a condition word only if you are naming a condition; the second is a fact already explained by a condition, not a purpose. If you are saying <b>why we do the action</b>, use <b class="kw-s">so that</b>. If you are saying <b>under what condition the result happens</b>, use <b class="kw-if">if</b> or <b class="kw-u">unless</b>.
+  </div>
+
+  <figure class="optional-art" hidden data-slot="images/board-contrast.png">
+    <img alt="Teaching board: if and unless versus so that" width="1160" height="700">
+    <figcaption>Visuals board · contrast</figcaption>
+  </figure>
+</section>
+
+<!-- ================= 6. MEME LAB ================= -->
+<section id="memelab" aria-labelledby="h-memelab">
+  <h2 id="h-memelab"><span class="num">6</span>Meme Lab 🤣🧪</h2>
+  <p class="lead">Finish each caption! Look at the words in <i>(brackets)</i>, think, then tap the right form. Wrong answers can be retried. <span class="hint">👆 Tap to make the meme!</span></p>
+  <p class="lab-score" id="labScore" aria-live="polite"></p>
+  <div class="btn-row"><button class="btn" type="button" id="labReset" style="--bg:#e8590c">🔄 Reset Meme Lab</button></div>
+  <div class="labs">
+
+<div class="lab" data-ans='["can"]'>
+  <div class="meme-img tall"><img src="images/faucet.jpg" alt="A dripping chrome tap, with a clear drop of water hanging from the spout"><span class="mt top" aria-hidden="true">A DRIPPING TAP…</span><span class="meme-tag">Meme 1</span></div>
+  <div class="lab-body">
+    <p class="lab-q">We close the tap tightly so that we <span class="gap">&nbsp;?&nbsp;</span> save water. <i>(ability / opportunity)</i></p>
+    <div class="opts" role="group" aria-label="Choose can or will"><button class="opt" type="button" data-ok="1">can</button><button class="opt" type="button" data-ok="0">will</button><button class="opt" type="button" data-ok="0">because</button></div>
+    <p class="feedback" aria-live="polite"></p>
+    <button class="reveal-btn lab-reveal" type="button">👀 Reveal answer</button>
+    <div class="lab-answer" hidden><div class="ex"><p class="ex-t">We close the tap tightly so that we can save water.</p><button class="say" type="button" aria-label="Listen">🔊</button></div><span class="q-type" style="background:#15803d">so that + can</span></div>
+    <p class="meme-src">📷 Nicole-Koehler · CC BY-SA 3.0 · <a href="#credits">Credits</a></p>
+  </div>
+</div>
+
+<div class="lab" data-ans='["will"]'>
+  <div class="meme-img"><img src="images/cloth-bag.jpg" alt="A cream Hong Kong PriceRite reusable shopping bag with a green Earth design"><span class="mt top" aria-hidden="true">AT THE SHOP…</span><span class="meme-tag">Meme 2</span></div>
+  <div class="lab-body">
+    <p class="lab-q">Bring a cloth bag so that you <span class="gap">&nbsp;?&nbsp;</span> not need a plastic one. <i>(intended future result)</i></p>
+    <div class="opts" role="group" aria-label="Choose can or will"><button class="opt" type="button" data-ok="1">will</button><button class="opt" type="button" data-ok="0">can</button><button class="opt" type="button" data-ok="0">unless</button></div>
+    <p class="feedback" aria-live="polite"></p>
+    <button class="reveal-btn lab-reveal" type="button">👀 Reveal answer</button>
+    <div class="lab-answer" hidden><div class="ex"><p class="ex-t">Bring a cloth bag so that you will not need a plastic one.</p><button class="say" type="button" aria-label="Listen">🔊</button></div><span class="q-type" style="background:#0f766e">so that + will</span></div>
+    <p class="meme-src">📷 Tawbabolve · CC BY-SA 3.0 · <a href="#credits">Credits</a></p>
+  </div>
+</div>
+
+<div class="lab" data-ans='["the cleaners"]'>
+  <div class="meme-img"><img src="images/recycling-bins.jpg" alt="Three labelled recycling bins for drink cans, glass and plastic bottles, and paper"><span class="mt top" aria-hidden="true">SORT THE BOTTLES…</span><span class="meme-tag">Meme 3</span></div>
+  <div class="lab-body">
+    <p class="lab-q">The class sorts the bottles so that <span class="gap">&nbsp;?&nbsp;</span> can recycle them. <i>(subject after so that)</i></p>
+    <div class="opts" role="group" aria-label="Choose the subject"><button class="opt" type="button" data-ok="1">the cleaners</button><button class="opt" type="button" data-ok="0">(no subject)</button><button class="opt" type="button" data-ok="0">because the cleaners</button></div>
+    <p class="feedback" aria-live="polite"></p>
+    <button class="reveal-btn lab-reveal" type="button">👀 Reveal answer</button>
+    <div class="lab-answer" hidden><div class="ex"><p class="ex-t">The class sorts the bottles so that the cleaners can recycle them.</p><button class="say" type="button" aria-label="Listen">🔊</button></div><span class="q-type" style="background:#7c3aed">so that + subject</span></div>
+    <p class="meme-src">📷 epSos.de · CC BY 2.0 · <a href="#credits">Credits</a></p>
+  </div>
+</div>
+
+<div class="lab" data-ans='["so that"]'>
+  <div class="meme-img"><img src="images/switch-monitor.jpg" alt="A university computer desk with the monitor on and a Save Energy sign on the wall"><span class="mt top" aria-hidden="true">SWITCH IT OFF…</span><span class="meme-tag">Meme 4</span></div>
+  <div class="lab-body">
+    <p class="lab-q">I switch off the monitor <span class="gap">&nbsp;?&nbsp;</span> I can save energy. <i>(purpose)</i></p>
+    <div class="opts" role="group" aria-label="Choose the linker"><button class="opt" type="button" data-ok="1">so that</button><button class="opt" type="button" data-ok="0">because</button><button class="opt" type="button" data-ok="0">unless</button></div>
+    <p class="feedback" aria-live="polite"></p>
+    <button class="reveal-btn lab-reveal" type="button">👀 Reveal answer</button>
+    <div class="lab-answer" hidden><div class="ex"><p class="ex-t">I switch off the monitor so that I can save energy.</p><button class="say" type="button" aria-label="Listen">🔊</button></div><span class="q-type" style="background:#dc2626">purpose 目的</span></div>
+    <p class="meme-src">📷 Richard001 · public domain · <a href="#credits">Credits</a></p>
+  </div>
+</div>
+
+<div class="lab" data-ans='["because"]'>
+  <div class="meme-img"><img src="images/cloudy-pond.jpg" alt="A polluted channel with litter on the bank and in the water"><span class="mt top" aria-hidden="true">THE WATER IS CLOUDY…</span><span class="meme-tag">Meme 5</span></div>
+  <div class="lab-body">
+    <p class="lab-q">The pond is cloudy <span class="gap">&nbsp;?&nbsp;</span> people left snack packets in the water. <i>(a reason already true)</i></p>
+    <div class="opts" role="group" aria-label="Choose because or so that"><button class="opt" type="button" data-ok="1">because</button><button class="opt" type="button" data-ok="0">so that</button><button class="opt" type="button" data-ok="0">if</button></div>
+    <p class="feedback" aria-live="polite"></p>
+    <button class="reveal-btn lab-reveal" type="button">👀 Reveal answer</button>
+    <div class="lab-answer" hidden><div class="ex"><p class="ex-t">The pond is cloudy because people left snack packets in the water.</p><button class="say" type="button" aria-label="Listen">🔊</button></div><span class="q-type" style="background:#b45309">because + fact</span></div>
+    <p class="meme-src">📷 Adityamadhav83 · CC BY-SA 4.0 · <a href="#credits">Credits</a></p>
+  </div>
+</div>
+
+<div class="lab" data-ans='["so that"]'>
+  <div class="meme-img"><img src="images/lunch-boxes.jpg" alt="A red monkey-face school lunch box on a yellow dotted tablecloth"><span class="mt top" aria-hidden="true">WE PICK THEM UP…</span><span class="meme-tag">Meme 6</span></div>
+  <div class="lab-body">
+    <p class="lab-q">We pick up the lunch boxes <span class="gap">&nbsp;?&nbsp;</span> the playground can stay tidy. <i>(For what purpose?)</i></p>
+    <div class="opts" role="group" aria-label="Choose the linker"><button class="opt" type="button" data-ok="1">so that</button><button class="opt" type="button" data-ok="0">unless</button><button class="opt" type="button" data-ok="0">if</button></div>
+    <p class="feedback" aria-live="polite"></p>
+    <button class="reveal-btn lab-reveal" type="button">👀 Reveal answer</button>
+    <div class="lab-answer" hidden><div class="ex"><p class="ex-t">We pick up the lunch boxes so that the playground can stay tidy.</p><button class="say" type="button" aria-label="Listen">🔊</button></div><span class="q-type" style="background:#dc2626">purpose, not condition</span></div>
+    <p class="meme-src">📷 Melissa (anotherlunch.com) · CC BY 2.0 · <a href="#credits">Credits</a></p>
+  </div>
+</div>
+
+<div class="lab" data-ans='["unless"]'>
+  <div class="meme-img"><img src="images/brook-trout-stream.jpg" alt="A brook trout swimming over stones in a clear stream"><span class="mt top" aria-hidden="true">FISH CANNOT LIVE HERE…</span><span class="meme-tag">Meme 7</span></div>
+  <div class="lab-body">
+    <p class="lab-q">Fish cannot live in this stream <span class="gap">&nbsp;?&nbsp;</span> the water is clean. <i>(Under what condition? if not)</i></p>
+    <div class="opts" role="group" aria-label="Choose the linker"><button class="opt" type="button" data-ok="1">unless</button><button class="opt" type="button" data-ok="0">so that</button><button class="opt" type="button" data-ok="0">because</button></div>
+    <p class="feedback" aria-live="polite"></p>
+    <button class="reveal-btn lab-reveal" type="button">👀 Reveal answer</button>
+    <div class="lab-answer" hidden><div class="ex"><p class="ex-t">Fish cannot live in this stream unless the water is clean.</p><button class="say" type="button" aria-label="Listen">🔊</button></div><span class="q-type" style="background:#9f1239">unless = if not</span></div>
+    <p class="meme-src">📷 Eric Engbretson, USFWS · Public domain · <a href="#credits">Credits</a></p>
+  </div>
+</div>
+
+<div class="lab" data-ans='["will"]'>
+  <div class="meme-img"><img src="images/recycling-bins.jpg" alt="Three labelled recycling bins for drink cans, glass and plastic bottles, and paper"><span class="mt top" aria-hidden="true">LABEL THE BINS CLEARLY…</span><span class="meme-tag">Meme 8</span></div>
+  <div class="lab-body">
+    <p class="lab-q">Label the bins clearly so that students <span class="gap">&nbsp;?&nbsp;</span> put rubbish in the right place. <i>(intended future result)</i></p>
+    <div class="opts" role="group" aria-label="Choose can or will"><button class="opt" type="button" data-ok="1">will</button><button class="opt" type="button" data-ok="0">can</button><button class="opt" type="button" data-ok="0">unless</button></div>
+    <p class="feedback" aria-live="polite"></p>
+    <button class="reveal-btn lab-reveal" type="button">👀 Reveal answer</button>
+    <div class="lab-answer" hidden><div class="ex"><p class="ex-t">Label the bins clearly so that students will put rubbish in the right place.</p><button class="say" type="button" aria-label="Listen">🔊</button></div><span class="q-type" style="background:#0f766e">so that + will</span></div>
+    <p class="meme-src">📷 epSos.de · CC BY 2.0 · <a href="#credits">Credits</a></p>
+  </div>
+</div>
+
+  </div>
+</section>
+
+<!-- ================= 7. CHECK / QUIZ ================= -->
+<section id="check" aria-labelledby="h-check">
+  <h2 id="h-check"><span class="num">7</span>Quick check ❓</h2>
+  <p class="lead">A short mix of <b class="kw-s">so that</b>, <b class="kw-if">if</b>, <b class="kw-u">unless</b> and <b class="kw-bc">because</b>. All items use today’s classroom sentences. You get instant feedback! 🎯</p>
+  <div class="quiz-box" id="quizA" aria-labelledby="hqa">
+    <h3 id="hqa">Choose the correct words ✏️ <span style="font-weight:700; font-size:.75em">(10 questions)</span></h3>
+    <div class="q-body"></div>
+  </div>
+</section>
+
+<!-- ================= 8. SUMMARY ================= -->
+<section id="summary" aria-labelledby="h-summary">
+  <h2 id="h-summary"><span class="num">8</span>Summary 📋</h2>
+  <p class="lead">One screen to take home (or print). Ask the right question, then choose the right form.</p>
+
+  <table class="sum-table">
+    <thead><tr><th>Ask</th><th>Form</th><th>Job</th><th>Example</th></tr></thead>
+    <tbody>
+      <tr class="r-first">
+        <td data-label="Ask">Under what condition?<br>在咩條條件下？</td>
+        <td data-label="Form"><span class="fm" style="color:#1d4ed8">if</span> + condition</td>
+        <td data-label="Job">condition 條件</td>
+        <td data-label="Example">If we pick up the lunch boxes, the playground will be tidy.<br>Fish cannot live in this stream if the water is not clean.</td>
+      </tr>
+      <tr class="r-third">
+        <td data-label="Ask">Under what condition? (if not)</td>
+        <td data-label="Form"><span class="fm" style="color:#9f1239">unless</span> + affirmative<br>(= if not)</td>
+        <td data-label="Job">condition 條件</td>
+        <td data-label="Example">Unless we pick up the lunch boxes, the playground will stay messy.<br>Fish cannot live in this stream unless the water is clean.</td>
+      </tr>
+      <tr class="r-zero">
+        <td data-label="Ask">For what purpose?<br>為咗咩呀？</td>
+        <td data-label="Form"><span class="fm">so that</span> + subject + can / will</td>
+        <td data-label="Job">purpose 目的</td>
+        <td data-label="Example">We pick up the lunch boxes so that the playground can stay tidy.<br>We keep the stream clean so that fish can live there.</td>
+      </tr>
+      <tr class="r-second">
+        <td data-label="Ask">Why is this already true?</td>
+        <td data-label="Form"><span class="fm" style="color:#b45309">because</span> + fact</td>
+        <td data-label="Job">reason 原因（已經係真）</td>
+        <td data-label="Example">The pond is cloudy because people left snack packets in the water.<br>❌ not “so that people left…”</td>
+      </tr>
+    </tbody>
+  </table>
+
+  <div class="formula">
+    action <span class="f-part"><b class="kw-s">so that</b> + <b class="kw-subj">subject</b> + <b class="kw-cw">can / will</b></span> purpose
+    <span class="f-sub"><b class="kw-cw">can</b> = the action makes the purpose possible. <b class="kw-cw">will</b> = the action is intended to bring about a future result. After <b class="kw-s">so that</b> there must be a subject. <b class="kw-so">so</b> alone usually means result: It rained heavily, so the picnic was cancelled.</span>
+  </div>
+
+  <div class="btn-row"><button class="btn" type="button" id="printBtn" style="--bg:#1f2a44">🖨️ Print the summary</button></div>
+</section>
+
+<!-- ================= CREDITS ================= -->
+<section id="credits" aria-labelledby="h-credits">
+  <h2 id="h-credits">📸 Credits</h2>
+  <p>All photographs are freely licensed (Creative Commons or public domain). Classroom copies were resized, compressed, and in some cases cropped for this page. Meme stills and short videos on this page are based on those photographs. No movie stills or copyrighted viral meme templates were used.</p>
+  <ul class="credits">
+    <li><b>Dripping tap</b> — <i>images/purpose-close-tap.jpg</i>, <i>media/purpose-close-tap.mp4</i> (GIF fallback in the same folder), and the uncaptioned lab photo <i>images/faucet.jpg</i>. A chrome tap with a water drop hanging from the aerator.<br><span class="cr-meta">Nicole-Koehler · CC BY-SA 3.0 · Wikimedia Commons: <a href="https://commons.wikimedia.org/wiki/File:Faucet.JPG">File:Faucet.JPG</a> · Licence: <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>. Cropped, resized and compressed for classroom use.</span></li>
+    <li><b>Cloth bag</b> — <i>images/purpose-cloth-bag.jpg</i> and the uncaptioned lab photo <i>images/cloth-bag.jpg</i>. A reusable shopping tote from the Hong Kong chain PriceRITE, with a globe print. The PriceRITE / 實惠 wordmark is part of the object, not added later.<br><span class="cr-meta">Tawbabolve · CC BY-SA 3.0 · Wikimedia Commons: <a href="https://commons.wikimedia.org/wiki/File:HK_PriceRite_Reusable_shopping_bags.JPG">File:HK PriceRite Reusable shopping bags.JPG</a> · Licence: <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>. Resized/compressed for classroom use.</span></li>
+    <li><b>Labelled recycling bins</b> — <i>images/purpose-sort-bottles.jpg</i> and the uncaptioned lab photo <i>images/recycling-bins.jpg</i>. Three labelled bins (drink cans; glass and plastic bottles; paper), used for “The class sorts the bottles so that the cleaners can recycle them.” The photographer’s “epsos.de” mark on the paper-bin sticker is still visible. The original title bar was cropped off.<br><span class="cr-meta">epSos.de (Flickr: epSos.de) · CC BY 2.0 · Wikimedia Commons: <a href="https://commons.wikimedia.org/wiki/File:Colorful_Recycling_Containers_for_Trash.jpg">File:Colorful Recycling Containers for Trash.jpg</a> · Licence: <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a>. The Commons page asks that <a href="http://epSos.de">epSos.de</a> be linked as the original author. Cropped, resized and compressed for classroom use.</span></li>
+    <li><b>Computer monitor</b> — <i>images/purpose-switch-monitor.jpg</i> and the uncaptioned lab photo <i>images/switch-monitor.jpg</i>. A computer station at the Kate Edger Information Commons, University of Auckland (21 November 2008), with the monitor on and a wall sign: “SAVE ENERGY — Please turn off your monitor when you finish using this computer.” Used for “I switch off the monitor so that I can save energy.” It is not a photograph of a Hong Kong classroom. A Dell wordmark is visible on the monitor; it is part of the original photo.<br><span class="cr-meta">Richard001 · Public domain (<a href="https://commons.wikimedia.org/wiki/File:Kate_Edger_Information_Commons_PC_and_desk.JPG">File:Kate Edger Information Commons PC and desk.JPG</a>, Commons template PD-self). Cropped, resized and compressed for classroom use.</span></li>
+    <li><b>Cloudy / littered water</b> — <i>images/reason-cloudy-pond.jpg</i> and the uncaptioned lab photo <i>images/cloudy-pond.jpg</i>. Water pollution from domestic garbage at a channel near VUDA Park beach in Visakhapatnam, India. Used to remember the classroom sentence “The pond is cloudy because people left snack packets in the water.” It is not a photograph of a Hong Kong school pond, and the litter is mixed household waste (not only snack packets).<br><span class="cr-meta">Adityamadhav83 · CC BY-SA 4.0 · Wikimedia Commons: <a href="https://commons.wikimedia.org/wiki/File:Water_pollution_due_to_domestic_garbage_at_a_channel_near_VUDA_Park_beach.jpg">File:Water pollution due to domestic garbage at a channel near VUDA Park beach.jpg</a> · Licence: <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>. Cropped, resized and compressed for classroom use.</span></li>
+    <li><b>Lunch box / playground</b> — <i>images/contrast-playground-if.jpg</i>, <i>unless</i>, <i>so-that.jpg</i>, the three-panel <i>contrast-playground-triple.jpg</i>, <i>media/contrast-playground-so-that.mp4</i> (GIF fallback in the same folder), and the uncaptioned lab photo <i>images/lunch-boxes.jpg</i>. A red monkey-face school lunch box on a yellow dotted tablecloth. Reused from the If vs Unless lesson.<br><span class="cr-meta">Melissa (anotherlunch.com / Flickr) · CC BY 2.0 · Wikimedia Commons: <a href="https://commons.wikimedia.org/wiki/File:Green_Sprouts_monkey_face_bento_lunch_box_(8575262636).jpg">File:Green Sprouts monkey face bento lunch box (8575262636).jpg</a> · Licence: <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a>. Resized/compressed for classroom use. The photograph also shows the photographer’s site watermark and the Green Sprouts product mark.</span></li>
+    <li><b>Stream / fish</b> — <i>images/contrast-stream-if.jpg</i>, <i>unless</i>, <i>so-that.jpg</i>, the three-panel <i>contrast-stream-triple.jpg</i>, <i>media/contrast-stream-so-that.mp4</i> (GIF fallback in the same folder), and the uncaptioned lab photo <i>images/brook-trout-stream.jpg</i>. A brook trout (<i>Salvelinus fontinalis</i>) swimming over stones in a native stream. Reused from the If vs Unless lesson. The if and unless stills use this clean-water photograph; the wording contrast is in the caption.<br><span class="cr-meta">Eric Engbretson, U.S. Fish and Wildlife Service · Public domain · Wikimedia Commons: <a href="https://commons.wikimedia.org/wiki/File:Brook_trout_swims_in_native_stream_underwater_fish_image.jpg">File:Brook trout swims in native stream underwater fish image.jpg</a>. Resized/compressed for classroom use.</span></li>
+    <li><b>Reusable bottles</b> — <i>images/metal-bottles.jpg</i>, used only in the short “from yesterday” purpose sentence. Two reusable metal water bottles.<br><span class="cr-meta">Amraepowell · CC0 1.0 · Wikimedia Commons: <a href="https://commons.wikimedia.org/wiki/File:Metal_Water_Bottles.jpeg">File:Metal Water Bottles.jpeg</a> · Licence: <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0</a>. Resized/compressed for classroom use.</span></li>
+  </ul>
+  <p>Meme captions on the stills and videos are set in Anton (SIL Open Font License).</p>
+  <p class="note tip">🎨 Page style follows the classroom “If… Conditional Sentences” grammar-intro site and the Unit 4 If vs Unless meme treatment. Open the whole folder (not only a copied index.html) so the pictures and short videos can load. Teaching wording matches section 2 of the 2 December Daily Notes. Styles and scripts stay inside this file.</p>
+</section>
+
+</main>
+
+<footer>HCY English · P.6 · Unit 4 Save the Earth <span style="font-weight:400">· <a href="#credits" style="color:#555">Image credits</a></span></footer>
+
+<div class="modal" id="modal" hidden>
+  <div class="modal-card" id="modalCard" role="dialog" aria-modal="true" aria-labelledby="mTitle" aria-describedby="mBody">
+    <button class="close-x" type="button" id="mClose" aria-label="Close">✖</button>
+    <div class="m-emoji" id="mEmoji" aria-hidden="true"></div>
+    <h3 id="mTitle"></h3>
+    <div id="mBody"></div>
+    <div class="btn-row" id="mBtns"><button class="btn" type="button" id="mOk" style="--bg:#1f6fd6">OK! 👍</button></div>
+  </div>
+</div>
+
+
+<script>
+(function () {
+  "use strict";
+  var reduceMotion = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  function $(id) { return document.getElementById(id); }
+
+  /* Pictures and videos load from this folder (images/ and media/). */
+  function setupMotion() {
+    var blocks = document.querySelectorAll(".meme-img.motion");
+    for (var i = 0; i < blocks.length; i++) {
+      (function (box) {
+        var video = box.querySelector("video");
+        var gif = box.querySelector("img.motion-gif");
+        function showStill() { box.className = "meme-img captioned motion is-still"; if (video) { try { video.pause(); } catch (e) {} } }
+        function showGif() {
+          if (gif && gif.getAttribute("data-src")) {
+            gif.src = gif.getAttribute("data-src");
+            gif.hidden = false;
+            box.className = "meme-img captioned motion is-gif";
+            if (video) { try { video.pause(); } catch (e) {} }
+          } else {
+            showStill();
+          }
+        }
+        if (reduceMotion) { showStill(); return; }
+        if (!video) { showStill(); return; }
+        var src = video.querySelector("source");
+        function fail() { showGif(); }
+        function keepVideoPaused() {
+          /* Autoplay blocked: keep the MP4, do not load the large GIF. */
+          try { video.controls = true; } catch (e) {}
+          video.removeAttribute("autoplay");
+          box.className = "meme-img captioned motion is-video";
+        }
+        video.addEventListener("error", fail);
+        if (src) src.addEventListener("error", fail);
+        var play = video.play();
+        if (play && typeof play.then === "function") {
+          play.then(function () { box.className = "meme-img captioned motion is-video"; }).catch(keepVideoPaused);
+        } else {
+          box.className = "meme-img captioned motion is-video";
+        }
+      })(blocks[i]);
+    }
+  }
+  setupMotion();
+
+  /* Optional later boards: show the figure only if the file is present. */
+  var slots = document.querySelectorAll(".optional-art[data-slot]");
+  for (var si = 0; si < slots.length; si++) {
+    (function (fig) {
+      var src = fig.getAttribute("data-slot");
+      var im = fig.querySelector("img");
+      if (!im || !src) return;
+      im.onload = function () { fig.hidden = false; };
+      im.onerror = function () { fig.hidden = true; im.removeAttribute("src"); };
+      im.src = src;
+    })(slots[si]);
+  }
+
+  function shuffle(a) {
+    a = a.slice();
+    for (var i = a.length - 1; i > 0; i--) { var j = Math.floor(Math.random() * (i + 1)); var t = a[i]; a[i] = a[j]; a[j] = t; }
+    return a;
+  }
+  function el(tag, cls, text) {
+    var e = document.createElement(tag);
+    if (cls) e.className = cls;
+    if (text != null) e.textContent = text;
+    return e;
+  }
+
+  /* ---------- Speech (en-GB) — Web Speech API, no keys ---------- */
+  var synth = window.speechSynthesis || null, voice = null, speakingBtn = null;
+  function pickVoice() {
+    if (!synth) return;
+    var vs = synth.getVoices() || [], i;
+    voice = null;
+    for (i = 0; i < vs.length; i++) if (/en[-_]GB/i.test(vs[i].lang)) { voice = vs[i]; break; }
+    if (!voice) for (i = 0; i < vs.length; i++) if (/^en/i.test(vs[i].lang)) { voice = vs[i]; break; }
+  }
+  if (synth && typeof window.SpeechSynthesisUtterance === "function") {
+    pickVoice();
+    if ("onvoiceschanged" in synth) synth.onvoiceschanged = pickVoice;
+  } else {
+    synth = null;
+    document.documentElement.classList.add("no-speech");
+  }
+  function cleanText(s) {
+    return s.replace(/[\u2190-\u21FF\u2300-\u27BF\u2B00-\u2BFF\uFE0F\u200D]|\uD83C[\uDC00-\uDFFF]|\uD83D[\uDC00-\uDFFF]|\uD83E[\uDC00-\uDFFF]/g, "").replace(/\s+/g, " ").trim();
+  }
+  function say(text, btn) {
+    if (!synth) return;
+    try {
+      synth.cancel();
+      if (speakingBtn) speakingBtn.classList.remove("speaking");
+      var u = new SpeechSynthesisUtterance(cleanText(text));
+      u.lang = "en-GB"; u.rate = 0.85;
+      if (voice) u.voice = voice;
+      if (btn) {
+        speakingBtn = btn; btn.classList.add("speaking");
+        u.onend = u.onerror = function () { btn.classList.remove("speaking"); };
+      }
+      synth.speak(u);
+    } catch (e) { /* speech not available */ }
+  }
+  var exBtns = document.querySelectorAll(".ex .say");
+  for (var sb = 0; sb < exBtns.length; sb++) {
+    exBtns[sb].addEventListener("click", function () {
+      var t = this.parentNode.querySelector(".ex-t");
+      say(t ? t.textContent : "", this);
+    });
+  }
+
+  /* ---------- Modal ---------- */
+  var modal = $("modal"), lastTrigger = null;
+  function openModal(o) {
+    lastTrigger = o.trigger || document.activeElement;
+    $("mEmoji").textContent = o.emoji || "";
+    $("mTitle").textContent = o.title || "";
+    var body = $("mBody");
+    body.innerHTML = o.html || "";
+    body.className = o.center ? "center" : "";
+    $("modalCard").style.setProperty("--mc", o.color || "#ff8a1f");
+    var btns = $("mBtns");
+    var extra = btns.querySelectorAll(".extra");
+    for (var i = 0; i < extra.length; i++) btns.removeChild(extra[i]);
+    if (o.extraBtn) {
+      var b = el("button", "btn extra", o.extraBtn.label);
+      b.type = "button"; b.style.setProperty("--bg", o.extraBtn.color || "#d6336c");
+      b.addEventListener("click", function () { closeModal(true); o.extraBtn.action(); });
+      btns.insertBefore(b, btns.firstChild);
+    }
+    modal.hidden = false;
+    $("mOk").focus();
+  }
+  function closeModal(noRefocus) {
+    if (modal.hidden) return;
+    modal.hidden = true;
+    if (!noRefocus && lastTrigger && lastTrigger.focus) lastTrigger.focus();
+  }
+  $("mClose").addEventListener("click", function () { closeModal(); });
+  $("mOk").addEventListener("click", function () { closeModal(); });
+  modal.addEventListener("click", function (e) { if (e.target === modal) closeModal(); });
+  document.addEventListener("keydown", function (e) {
+    if (e.key === "Escape" && !modal.hidden) closeModal();
+  });
+
+  /* ---------- Situation switcher (if / unless / so that) ---------- */
+  var SITS = {
+    A: {
+      if: {
+        q: "Ask: Under what condition?  在咩條條件下？",
+        sent: "If we pick up the lunch boxes, the playground will be tidy.",
+        why: "if names the condition that makes the result happen. We are not yet saying why someone chooses to pick the boxes up."
+      },
+      unless: {
+        q: "Ask: Under what condition? (if not)  在咩條條件下？",
+        sent: "Unless we pick up the lunch boxes, the playground will stay messy.",
+        why: "unless = if not. If we do not pick them up, the playground stays messy. Still a condition, not a purpose."
+      },
+      sothat: {
+        q: "Ask: For what purpose?  為咗咩呀？",
+        sent: "We pick up the lunch boxes so that the playground can stay tidy.",
+        why: "Now we start from the action we take, and we name the purpose we want. That purpose may not have happened yet."
+      }
+    },
+    B: {
+      if: {
+        q: "Ask: Under what condition?  在咩條條件下？",
+        sent: "Fish cannot live in this stream if the water is not clean.",
+        why: "if names the condition under which the fish cannot live. This sentence does not say why we take an action."
+      },
+      unless: {
+        q: "Ask: Under what condition? (if not)  在咩條條件下？",
+        sent: "Fish cannot live in this stream unless the water is clean.",
+        why: "unless the water is clean = if the water is not clean. Same meaning as the if sentence. Still a condition."
+      },
+      sothat: {
+        q: "Ask: For what purpose?  為咗咩呀？",
+        sent: "We keep the stream clean so that fish can live there.",
+        why: "Here we take action (we keep the stream clean) for a purpose: fish can live there."
+      }
+    }
+  };
+  var sit = "A", form = "sothat";
+  function paintSit() {
+    var d = SITS[sit][form];
+    $("sitQ").textContent = d.q;
+    $("sitSent").textContent = d.sent;
+    $("sitWhy").textContent = d.why;
+    $("sitCard").style.setProperty("--c", form === "if" ? "#bfdbfe" : form === "unless" ? "#fecdd3" : "#fecaca");
+    $("sitCard").style.setProperty("--tint", form === "if" ? "#eef4ff" : form === "unless" ? "#fff1f2" : "#fff1f2");
+  }
+  function pressGroup(root, attr, val) {
+    var btns = root.querySelectorAll(".btn");
+    for (var i = 0; i < btns.length; i++) {
+      btns[i].setAttribute("aria-pressed", btns[i].getAttribute(attr) === val ? "true" : "false");
+    }
+  }
+  $("sitPick").addEventListener("click", function (e) {
+    var b = e.target.closest(".btn"); if (!b) return;
+    sit = b.getAttribute("data-sit");
+    pressGroup($("sitPick"), "data-sit", sit);
+    paintSit();
+  });
+  $("formPick").addEventListener("click", function (e) {
+    var b = e.target.closest(".btn"); if (!b) return;
+    form = b.getAttribute("data-form");
+    pressGroup($("formPick"), "data-form", form);
+    paintSit();
+  });
+  $("sitSay").addEventListener("click", function () { say($("sitSent").textContent, this); });
+  paintSit();
+
+  /* ---------- Meme Lab ---------- */
+  var labs = document.querySelectorAll(".lab"), labSolved = 0, labResets = [];
+  function labScore() {
+    $("labScore").textContent = "🤣 Memes made: " + labSolved + " / " + labs.length + (labSolved === labs.length ? "  🏆 Meme master!" : "");
+  }
+  Array.prototype.forEach.call(labs, function (lab) {
+    var optBox = lab.querySelector(".opts"), btns = Array.prototype.slice.call(optBox.querySelectorAll(".opt"));
+    var fbEl = lab.querySelector(".feedback"), gaps = lab.querySelectorAll(".gap"), ans = JSON.parse(lab.getAttribute("data-ans"));
+    var rev = lab.querySelector(".lab-reveal"), box = lab.querySelector(".lab-answer"), done = false;
+    function order() { shuffle(btns).forEach(function (b) { optBox.appendChild(b); }); }
+    function fill() {
+      for (var g = 0; g < gaps.length; g++) gaps[g].textContent = ans[g];
+      box.hidden = false; rev.hidden = true;
+      btns.forEach(function (x) { x.disabled = true; if (x.getAttribute("data-ok") === "1") x.classList.add("right"); });
+    }
+    btns.forEach(function (b) {
+      b.addEventListener("click", function () {
+        if (done) return;
+        if (b.getAttribute("data-ok") === "1") {
+          done = true; fill();
+          fbEl.className = "feedback good"; fbEl.textContent = "✅ Brilliant! You made the meme! 🎉";
+          lab.classList.add("solved"); labSolved++; labScore();
+        } else {
+          b.classList.add("wrong"); b.disabled = true;
+          fbEl.className = "feedback bad"; fbEl.textContent = "❌ Not this one. Ask the question again: purpose or condition?";
+        }
+      });
+    });
+    rev.addEventListener("click", function () {
+      if (done) return;
+      done = true; fill();
+      fbEl.className = "feedback"; fbEl.textContent = "👀 Here’s the answer. Read it aloud!";
+    });
+    labResets.push(function () {
+      done = false; lab.classList.remove("solved"); box.hidden = true; rev.hidden = false;
+      fbEl.className = "feedback"; fbEl.textContent = "";
+      for (var g = 0; g < gaps.length; g++) gaps[g].textContent = "\u00a0?\u00a0";
+      btns.forEach(function (x) { x.disabled = false; x.classList.remove("right", "wrong"); });
+      order();
+    });
+    order();
+  });
+  $("labReset").addEventListener("click", function () { labSolved = 0; labResets.forEach(function (f) { f(); }); labScore(); });
+  labScore();
+
+  /* ---------- Quick check ---------- */
+  var BANK_A = [
+    { q: "We close the tap tightly ___ we can save water.", a: "so that", o: ["because", "unless"], why: "This is a purpose: we close the tap so that saving water becomes possible." },
+    { q: "The pond is cloudy ___ people left snack packets in the water.", a: "because", o: ["so that", "if"], why: "The litter is already there. A reason that is already true uses because, not so that." },
+    { q: "___ we pick up the lunch boxes, the playground will stay messy.", a: "Unless", o: ["So that", "Because"], why: "This names the condition (if we do not pick them up). unless = if not." },
+    { q: "We pick up the lunch boxes ___ the playground can stay tidy.", a: "so that", o: ["unless", "because"], why: "We do the action for a purpose. Ask: For what purpose?" },
+    { q: "Fish cannot live in this stream ___ the water is clean.", a: "unless", o: ["so that", "because"], why: "This is a condition (if the water is not clean), not a purpose." },
+    { q: "We keep the stream clean ___ fish can live there.", a: "so that", o: ["if", "unless"], why: "We take action for a purpose: fish can live there." },
+    { q: "Bring a cloth bag so that you ___ not need a plastic one.", a: "will", o: ["can", "because"], why: "will: the action is intended to bring about a future result." },
+    { q: "I switch off the monitor so that I ___ save energy.", a: "can", o: ["will", "unless"], why: "can: switching the monitor off makes saving energy possible." },
+    { q: "Which sentence is a TRAP (wrong)?", a: "The pond is cloudy so that people left snack packets there.", o: ["The pond is cloudy because people left snack packets there.", "We close the tap tightly so that we can save water."], why: "A reason that is already true uses because, not so that." },
+    { q: "Which question does a so that clause answer?", a: "For what purpose?", o: ["Under what condition?", "Why is this already true?"], why: "so that names the purpose of an action. if / unless name a condition. because names a reason that is already true." }
+  ];
+
+  function Quiz(root, bank, modeLabel) {
+    var body = root.querySelector(".q-body");
+    var items, idx, score, answered;
+    function start() {
+      items = shuffle(bank).map(function (it) {
+        return { it: it, opts: shuffle([it.a].concat(it.o)) };
+      });
+      idx = 0; score = 0; answered = false;
+      render(false);
+    }
+    function render(focus) {
+      body.textContent = "";
+      var N = items.length, cur = items[idx], it = cur.it;
+      var top = el("div", "q-top");
+      top.appendChild(el("span", null, "Question " + (idx + 1) + " / " + N));
+      var sc = el("span", "q-score", "Score: " + score);
+      top.appendChild(sc);
+      body.appendChild(top);
+      var prog = el("div", "q-prog"), bar = el("div");
+      bar.style.width = (idx / N * 100) + "%";
+      prog.appendChild(bar); body.appendChild(prog);
+      var qt = el("p", "q-text");
+      qt.tabIndex = -1;
+      var gapSpan = null;
+      if (it.q.indexOf("___") >= 0) {
+        var parts = it.q.split("___");
+        qt.appendChild(document.createTextNode(parts[0]));
+        gapSpan = el("span", "gap", "\u00a0?\u00a0");
+        gapSpan.setAttribute("aria-label", "blank");
+        qt.appendChild(gapSpan);
+        qt.appendChild(document.createTextNode(parts[1] || ""));
+      } else {
+        qt.appendChild(document.createTextNode(it.q));
+      }
+      body.appendChild(qt);
+      var opts = el("div", "opts");
+      opts.setAttribute("role", "group");
+      opts.setAttribute("aria-label", "Answers");
+      var fbk = el("p", "feedback");
+      fbk.setAttribute("aria-live", "polite");
+      var nextRow = el("div", "btn-row");
+      var next = el("button", "btn", idx + 1 < N ? "Next ➜" : "See my score 🏆");
+      next.type = "button"; next.style.setProperty("--bg", "#9c36b5"); next.hidden = true;
+      next.addEventListener("click", function () {
+        if (idx + 1 < N) { idx++; render(true); } else finish();
+      });
+      var buttons = [];
+      cur.opts.forEach(function (o) {
+        var b = el("button", "opt", o);
+        b.type = "button";
+        b.addEventListener("click", function () {
+          if (answered) return;
+          answered = true;
+          var ok = o === it.a;
+          buttons.forEach(function (x) {
+            x.btn.disabled = true;
+            if (x.val === it.a) x.btn.classList.add("right");
+          });
+          if (!ok) b.classList.add("wrong");
+          if (ok) score++;
+          sc.textContent = "Score: " + score;
+          bar.style.width = ((idx + 1) / N * 100) + "%";
+          fbk.className = "feedback " + (ok ? "good" : "bad");
+          fbk.textContent = "";
+          if (gapSpan) { gapSpan.textContent = it.a; gapSpan.removeAttribute("aria-label"); }
+          fbk.appendChild(document.createTextNode(ok ? "✅ Correct! " : "❌ Not quite. The answer is “" + it.a + "”. "));
+          if (it.why) fbk.appendChild(el("span", "f2", it.why));
+          next.hidden = false;
+          next.focus({ preventScroll: true });
+        });
+        buttons.push({ btn: b, val: o });
+        opts.appendChild(b);
+      });
+      body.appendChild(opts);
+      body.appendChild(fbk);
+      nextRow.appendChild(next);
+      body.appendChild(nextRow);
+      answered = false;
+      if (focus) qt.focus({ preventScroll: true });
+    }
+    function verdict(p) {
+      return p === 1 ? ["🏆", "Perfect! Purpose and condition champion!"] :
+             p >= 0.8 ? ["🌟", "Excellent work!"] :
+             p >= 0.6 ? ["👍", "Good job! Ask the question again: purpose or condition?"] :
+                        ["💪", "Nice try! Read the formulas and try again."];
+    }
+    function finish() {
+      var N = items.length, p = score / N, v = verdict(p);
+      var stars = p === 1 ? "⭐⭐⭐" : p >= 0.6 ? "⭐⭐" : "⭐";
+      body.textContent = "";
+      var res = el("div", "q-result");
+      res.appendChild(el("div", "stars", stars));
+      res.appendChild(el("div", "big", score + " / " + N));
+      res.appendChild(el("p", null, v[0] + " " + v[1]));
+      var row = el("div", "btn-row"), again = el("button", "btn", "🔄 Try again");
+      again.type = "button"; again.style.setProperty("--bg", "#9c36b5");
+      again.addEventListener("click", function () { start(); });
+      row.appendChild(again); res.appendChild(row);
+      body.appendChild(res);
+      openModal({
+        emoji: v[0], title: modeLabel + " score: " + score + " / " + N, color: "#9c36b5", center: true,
+        html: '<p class="stars" style="margin:0">' + stars + '</p><p>' + v[1] + '</p>',
+        trigger: again,
+        extraBtn: { label: "🔄 Try again", color: "#9c36b5", action: function () { start(); } }
+      });
+    }
+    start();
+    return { start: start };
+  }
+  Quiz($("quizA"), BANK_A, "Quick check");
+
+  /* ---------- Print summary ---------- */
+  $("printBtn").addEventListener("click", function () {
+    document.body.classList.add("print-summary");
+    window.print();
+    setTimeout(function () { document.body.classList.remove("print-summary"); }, 500);
+  });
+  window.addEventListener("afterprint", function () { document.body.classList.remove("print-summary"); });
+
+  window.__soThatPurpose = { SITS: SITS, BANK_A: BANK_A };
+})();
+</script>
+
+</body>
+</html>
